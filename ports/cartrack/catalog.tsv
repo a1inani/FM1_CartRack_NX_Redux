@@ -1,0 +1,485 @@
+zp12	zp12	zvenson	drums	3.0	2026-11-27	2026-10-08	601	36	40	612919	8	new	GPL-3.0	zvenson/zp12	001110
+hortator	Hortator	DEADACTIVE	drums	1.0.1	2026-11-03	2026-10-08	1225	102	82	609649	0	new	GPL-3.0	deadactive/hortator	000010
+hortator-bt	Hortator (Bluetooth)	DEADACTIVE	drums	1.0.1	2026-11-03	2026-10-28	156	11	82	609649	0	new	GPL-3.0	deadactive/hortator	000010
+felucca	Felucca	Leo Kuroshita (Hugelton Instruments)	groove, dev	1.8.5	2026-12-11	2026-10-08	7448	662	842	612216	14	new	GPL-3.0	hugelton/Felucca	000110
+salt	Felucca [Salt]	Chance Roth (ChanceTheMaker)	groove	0.9-salt14	2026-10-05	2026-10-08	95	-	9	609662	0	old	GPL-3.0	ChanceTheMaker/Felucca	000111
+jangada	Jangada	zednaked	groove	1.0.1	2026-10-16	2026-10-08	133	-	42	610133	0	old	GPL-3.0	zednaked/jangada	000110
+ghoulbox	GHOULBOX	Jason Persinger	groove	2.4.1	2026-11-26	2026-10-09	2796	195	102	610086	2	new	GPL-3.0	jasonpersinger/ghoulbox-fm1-dungeon-synth	100110
+melodee	Melodee	keremimo	groove	1.6.1	2026-11-02	2026-10-08	3410	-	242	668948	1	new	GPL-3.0	keremimo/melodee	000110
+sloop	SLOOP	isod89	groove	2.8.5	2026-11-04	2026-10-08	21801	2340	1023	610076	0	new	GPL-3.0	isod89/sloop-fm1	000110
+clipper	Clipper	isod89	synth	1.3.1	2026-11-04	2026-10-22	3768	245	100	610105	0	new	GPL-3.0	isod89/clipper-fm1	000110
+bubba	Bubba Machine	Erbubar23	groove	0.10.0-beta	2026-10-25	2026-10-13	175	2	10	699956	1	any	GPL-3.0	Erbubar23/bubba-machine	000011
+floyd	SLOOP Floyd FM	Rene Bohne	synth	2.4	2026-10-06	2026-10-09	130	-	3	609802	0	old	GPL-3.0	renebohne/sloop-fm1	000110
+sloopbanks	SLOOP DX7 Banks	majnikool	groove	2.5-b28-test	2026-10-09	2026-10-09	233	7	5	610019	0	old	GPL-3.0	majnikool/sloop-fm1	001111
+sloopdx	sloopDX	zvenson	groove	4.0.2	2026-11-27	2026-10-08	694	27	30	610154	7	new	GPL-3.0	zvenson/dxsloop	001110
+x0x	X0X	Charles Vestal	groove	1.3.1	2026-11-29	2026-10-08	4407	377	281	609682	10	new	GPL-3.0	charlesvestal/fm1-x0x	001010
+x0xrmx	X0X-RMX	Mr-Roboto (Oliver)	groove	1.1.0	2026-10-18	2026-10-17	141	3	8	609680	1	old	GPL-3.0	Mr-Roboto/fm1-x0x-rmx	001010
+fomni	FoMni	Charles Vestal	chords	0.5.1	2026-11-29	2026-10-08	1139	69	90	609659	6	new	GPL-3.0	charlesvestal/fm1-fomni	001011
+choralroot	ChoralRoot	Quixotic7	chords	0.46	2026-11-24	2026-10-08	3003	160	122	676628	63	new	GPL-3.0	Quixotic7/ChoralRootFM1	000011
+waveloop	WaveLoop FM-1	ELI7VH	groove	1.0.5.2-midi23	2026-10-09	2026-10-09	229	-	11	609849	0	old	GPL-3.0	ELI7VH/Felucca	000110
+obervave	OberVave	zvenson	synth	4.0	2026-12-13	2026-10-13	5359	417	83	612280	42	new	GPL-3.0	zvenson/obervave	001010
+shineon	Shine On	zvenson	synth	3.5.2	2026-11-27	2026-10-18	325	17	9	612272	3	new	GPL-3.0	zvenson/shineon	001010
+dinghy	Dinghy	zvenson	dev	0.6.1	2026-11-26	2026-10-09	28	-	61	612256	4	new	GPL-3.0	zvenson/dinghy	000011
+vibe-link	VIBE FM Link	zvenson	other	0.4	2026-11-07	2026-11-07	115	30	3	612229	0	new	GPL-3.0	zvenson/vibe-link	000001
+fimba	FiMba-1	jadamsowers	synth	0.7.0	2026-11-09	2026-10-08	574	40	24	609659	0	new	GPL-3.0	jadamsowers/fm1-fimba	000011
+jiant	JIANT FM	juanjiant-bit	groove	V10.9.25	2026-12-14	2026-10-10	14830	1435	311	718080	761	new	GPL-3.0	juanjiant-bit/JIANT	000110
+chord	fm1-chord	math0ne	chords	0.3	2026-10-09	2026-10-12	386	10	16	609851	0	old	GPL-3.0	math0ne/fm1-chord	000011
+fumi	FuMi-1	cartesive	chords	1.1.1	2026-11-18	2026-10-12	428	31	23	609659	1	new	GPL-3.0	cartesive/fumi-1	001010
+maku	MAKU	okumurari	groove	1.0	2026-10-16	2026-10-12	290	2	27	610086	0	old	GPL-3.0	okumurari2/maku	000010
+rainbow	Rainbow Mode	joshbartlettband-web	other	1.1.5-rb9	2026-12-09	2026-10-12	1369	129	33	610086	87	new	GPL-3.0	joshbartlettband-web/felucca-rainbow	000010
+amb	AMB-1	Charles Vestal	synth	1.3.3	2026-11-29	2026-10-13	6533	639	173	616816	2	new	MPL-2.0	charlesvestal/fm1-amb	110010
+ctl	CTL-1	Charles Vestal	other	1.1.1	2026-11-29	2026-10-13	77	-	32	616816	11	new	MPL-2.0	charlesvestal/fm1-ctl	000010
+winampfm	winampFM Synth	Hericdk	groove	0.12	2026-10-14	2026-10-14	232	16	12	610019	0	old	GPL-3.0	hericdk/winampFM	000011
+polly	Polly	Charles Vestal	chords	0.6.5	2026-11-29	2026-10-13	141	-	31	662036	3	new	GPL-3.0	charlesvestal/fm1-polly	001011
+etch	ETCH	Joppe Sikken (SikkenWorks)	synth	1.88	2026-10-30	2026-10-13	116	-	10	610086	0	any	GPL-3.0	SikkenWorks/ETCH	000110
+fm106	FM-106	PatttF	synth	1.02	2026-11-14	2026-10-13	1233	78	27	611486	1	new	GPL-3.0	PatttF/fm-106	001000
+tribe	TRIBE	apiel	groove	0.3-beta	2026-10-22	2026-10-13	125	-	14	609680	0	old	GPL-3.0	apiel/fm1-tribe	000011
+duell	DUELL	OSCILL/R	synth	1.5.6	2026-12-07	2026-10-13	181	4	26	615007	26	new	GPL-3.0	oscillr/DUELL	000110
+skiff	Skiff	illuminus5	groove	2.8	2026-12-12	2026-10-13	10970	1092	252	610471	31	new	GPL-3.0	illuminus5/skiff	000110
+fart	Fart Machine One	adamcharleswilsonmusic-code	other	1.1.0	2026-10-23	2026-10-13	1689	130	26	609657	0	old	GPL-3.0	adamcharleswilsonmusic-code/Fart-Machine-One	000010
+orbit	ORBIT	dspaudio	groove	1.0.1B	2026-11-04	2026-10-13	414	18	46	610032	0	old	GPL-3.0	dspaudio/orbit	000010
+felucca8	Felucca 8 Patterns	echoe	groove	1.8.8	2026-12-13	2026-10-13	94	4	6	610286	32	new	GPL-3.0	echoe/Felucca_8_patterns	000110
+pigeon	PIGEON	The Shrimp Blimp	drums	0.5.0-beta.1	2026-10-21	2026-10-15	55	-	10	611106	0	old	GPL-3.0	TheShrimpBlimp/pigeon	000011
+cs1	CS-1	twochannels	synth	2026.10.22	2026-10-22	2026-10-15	541	19	14	610113	0	old	GPL-3.0	twochannels/CS-1	001010
+hyp1	HYP-1	RedtailWorks	groove	1.5.83	2026-12-06	2026-10-15	1516	135	37	614938	12	new	GPL-3.0	RustyPawz/fm1-HYP1	000010
+tonitor	Tonitor	Nuno Zimas	synth	2026.12.03	2026-12-03	2026-10-15	1884	101	43	610014	1	new	GPL-3.0	nzimas/tonitor	100010
+bocjuhn	bocjuhn	ryuji kanagawa	synth	1.0.0-rc10	2026-11-11	2026-11-03	83	8	0	609992	0	old	GPL-3.0	IanP06/bocjuhn	000011
+aisling	AISLING	CU_STE	synth	1.9.1	2026-12-12	2026-11-03	751	160	6	611800	306	new	GPL-3.0	stephencummins/fm1-aisling	110110
+demake	Demake	Sequencist	synth	1.0.0	2026-12-14	2026-11-03	601	57	5	610582	8	new	GPL-3.0	InigoHernandez/demake-synth	000010
+bigorna	Bigorna	Nuno Zimas	groove	2026.12.03	2026-12-03	2026-11-02	343	37	20	610014	40	new	GPL-3.0	nzimas/bigorna	000010
+noizdemons	NOIZ DEMONS	SPIKE the Percussionist	synth	666	2026-10-15	2026-10-15	276	-	10	610086	1	old	GPL-3.0	SPIKE-the-Percussionist/noiz_demons	000000
+coralflower	CoralFlower	FicusFicusov	chords	8.0.2	2026-12-10	2026-10-15	4300	448	44	610313	64	new	GPL-3.0	FicusFicusov/CoralFlower	000010
+vector37	Vector37	genkigenki	synth	0.3.2	2026-11-13	2026-10-16	92	-	20	610019	0	old	GPL-3.0	genkigenki/Vector37	000011
+mc1	MC-1	dspaudio	groove	1.2.0	2026-10-20	2026-10-16	69	-	7	610089	0	old	GPL-3.0	dspaudio/mc-1	000010
+beetle	BEETLE	Joppe Sikken (SikkenWorks)	tracker	1.90.0	2026-11-26	2026-10-16	39	-	8	610129	2	new	GPL-3.0	SikkenWorks/BEETLE	000110
+min1	MIN-1	Reytian	other	0.2.2	2026-11-05	2026-10-16	127	-	7	609657	0	new	GPL-3.0	Reytian/fm1-min1	000011
+purplemonkey	PurpleMonkey	Quixotic7	other	0.12	2026-11-08	2026-10-16	246	16	12	610163	0	new	GPL-3.0	Quixotic7/PurpleMonkeyFM1	000011
+gammawave	Pocket GammaWave	ShadowTune (GammaWave Audio)	groove	1.2.1-GW	2026-10-26	2026-10-16	143	-	11	610113	0	old	GPL-3.0	fvalente/GammaWave-FM1	000110
+tuna	Tuna	delirioux	groove	1.2-99d50fb	2026-11-13	2026-10-16	231	14	5	610090	0	new	GPL-3.0	delirioux/tuna	010010
+frodhes	Frodhes	Leonardo Mirabal	synth	0.9.19	2026-12-12	2026-10-16	418	27	21	612225	378	new	GPL-3.0	leonardoMirabal/frodhes	001011
+fomajam	FOMAJAM	konsumer	drums	0.1.12	2026-11-10	2026-10-16	71	-	6	610132	0	new	GPL-3.0	konsumer/fomajam	000011
+kawa	KAWA	Omnipotard	tracker	0.9	2026-11-09	2026-10-20	332	19	20	610280	0	new	GPL-3.0	Guizmoh/Kawa-Tracker-Fm1	000011
+nmsfm	No Man Sky FM	Hericdk	other	0.9	2026-11-02	2026-10-18	132	3	9	610052	0	old	GPL-3.0	hericdk/nomanskyFM	000011
+fm1quest	FM1 Quest	Hericdk	other	43	2026-11-02	2026-10-18	172	-	15	610052	0	old	GPL-3.0	hericdk/fm1-quest	000110
+grimm	GR!MM	GR!MM	groove	3.0	2026-11-30	2026-10-18	3478	304	74	612555	21	new	GPL-3.0	GRiMMBIENT/grimm	100110
+cutador	Cut-A-Dor	Kid Bunka	drums	1.2.1	2026-10-18	2026-10-19	100	-	4	609696	0	old	GPL-3.0	kidbee85-beep/cut-a-dor-release	000010
+mutable	Mutable Dreams	Kid Bunka	groove, synth	2.5	2026-12-10	2026-10-20	4741	473	53	614944	27	new	GPL-3.0	kidbee85-beep/mutable-dreams	010110
+fm1gm	FM1-GM	jartificer	groove	1.2.0	2026-11-08	2026-10-19	113	3	16	609661	0	new	GPL-3.0	jartificer/fm1-gm	000110
+386dx	386DX	seajaysec	other	2.0	2026-11-04	2026-10-19	54	-	8	609406	0	old	GPL-3.0	seajaysec/386-DX-FM1-KaraokeBot	000100
+bunker	Bunker Evolved	Kid Bunka	synth	1.0.0	2026-10-17	2026-10-19	193	7	2	610090	0	old	GPL-3.0	kidbee85-beep/bunker-evolved	110110
+opn1	OPN-1	putchdev	synth	2.0.1	2026-11-13	2026-10-19	91	1	2	610131	0	new	GPL-3.0	putchdev/opn-1	001010
+sid1	SID-1	putchdev	synth	1.0.1	2026-11-13	2026-10-19	82	-	0	610131	0	new	GPL-3.0	putchdev/sid-1	001010
+minitone	Mini-Tone	Stephane Schmitz	groove	1.0.5	2026-10-26	2026-10-19	307	-	6	610086	0	old	GPL-3.0	eldontyrellcorp/Mini-Tone	000010
+morpheus	MORPHEUS	Ben Badio	other	1.0.0	2026-10-19	2026-10-19	15	-	2	610110	0	old	GPL-3.0	benbadio/morpheus-fm1	000010
+fmini	FMini-1	Ruppert	synth	2.6.0	2026-11-15	2026-10-19	6154	700	68	610220	35	new	GPL-3.0	ruppert/fmini-1	001010
+dub	DUB-1	sbegueria	groove	1.6.2	2026-12-09	2026-10-19	2090	228	53	609975	10	new	GPL-3.0	sbegueria/fm1-dub	010010
+fmel	FMEL-1	Antonio Altea	synth	1.3	2026-11-10	2026-10-19	636	56	13	612230	0	new	GPL-3.0	AntonioAltea/fmel-1	001010
+zen	ZEN-1	aceyprime	synth	1.2	2026-10-21	2026-10-19	1825	98	15	609657	0	old	GPL-3.0	aceyprime/zen-1	100010
+golana	Golana	Gadlele	synth	1.3	2026-10-26	2026-10-19	413	3	14	610086	1	old	GPL-3.0	Gadlele/Golana	000010
+golanadz	Golana DZ Edition	dzwerg	groove	0.1.0-beta	2026-10-17	2026-10-22	9	-	0	610086	0	old	GPL-3.0	dzwerg/Golana-DZ	000001
+modelar	MODELAR	Hirakos	synth	0.3	2026-10-22	2026-10-22	88	-	1	610136	0	old	MPL-2.0	hirakos999/MODELAR	110011
+niagara	Niagara Drift	Evan Yerburgh	synth	0.5	2026-12-13	2026-10-19	2144	253	31	611729	151	new	GPL-3.0	evanyerburgh/niagara-drift	100011
+unholy	Unholy Union	actuallysparky	synth	0.2.3	2026-10-13	2026-10-19	14	-	6	610567	0	old	GPL-3.0	actuallysparky/FM-1-Unholy-Union-generative-drone-firmware	110011
+emb	Evander's Music Box	Michail Tsakiroglou	synth	1.5.2	2026-10-16	2026-10-19	44	-	4	610090	0	old	-	MikeTsak/Evanders-Music-Box--FM-1-LARP-firmware	000010
+chipbox	Chipbox	pbarilla	groove	1.7.0-signatureshowcase	2026-11-14	2026-10-20	501	36	12	611700	0	new	GPL-3.0	pbarilla/chipbox	000110
+loom	LOOM-8	Charles Vestal	groove	0.36	2026-12-14	2026-10-22	2583	457	150	723220	677	new	MPL-2.0	charlesvestal/fm1-loom	000011
+monk	MONK-1	Charles Vestal	synth	0.10	2026-11-05	2026-10-22	636	73	16	609659	2	new	GPL-3.0	charlesvestal/fm1-monk	000011
+flyfish	Flyfish	delirioux	other	1.1.1-fc4974e	2026-11-08	2026-10-20	22	1	2	610090	0	new	GPL-3.0	delirioux/flyfish	000010
+bytemania	Bytemania	lloyd (llozd)	synth	1.3.3	2026-11-23	2026-10-20	75	-	6	610139	2	new	GPL-3.0	llozd/bytemania	000010
+hera	HERA	Ben Badio	groove	1.1	2026-10-21	2026-10-23	90	-	1	610110	0	old	GPL-3.0	benbadio/hera-fm1	000010
+frasil	FRASIL	Styves Goupil	synth	3.5	2026-12-08	2026-10-23	3689	437	30	616816	3	new	MPL-2.0	styvesgoupil/frasil	100110
+tessera	Tessera Synth	Theo Dainis (Rastapopolix)	groove	3.7.7	2026-12-02	2026-10-23	563	28	44	610617	1659	new	GPL-3.0	Rastapopolix/tessera	000110
+delrio	Del Rio	Jess Del Rio	drums	1.0.1	2026-11-20	2026-10-24	149	8	4	611354	5	old	MPL-2.0	jsopdebeeck/fm1-delrio	000010
+carnac	Carnac OS	OrbVorgis	synth	0.9.6	2026-10-29	2026-10-24	155	-	15	609680	80	old	GPL-3.0	OwenKirby/carnac-os	000011
+drift	DRIFT	FBNFRTG	synth	1.1.1	2026-12-08	2026-10-23	202	5	5	610695	2	old	GPL-3.0	FBNFRTG/drift-fm1	100010
+sidou	SIDOU	Denis Sablic	tracker	2.1.1	2026-12-05	2026-10-23	134	13	14	610902	284	new	GPL-3.0	dsablic/sidou	000110
+mono2k	MONO2K	Inigo Hernandez	groove	1.13	2026-11-20	2026-10-25	1125	99	44	614123	53	new	GPL-3.0	InigoHernandez/mono2k	000110
+caravel	Caravel	BonszaiMusic	synth	2.2.0	2026-12-12	2026-10-25	247	32	32	610193	162	new	GPL-3.0	bonszaimusic/caravel	000110
+midimon	MIDIMON	ignis32	other	0.5	2026-11-08	2026-10-25	10	-	5	614938	0	new	MPL-2.0	ignis32/midimonitor_fm1	000001
+makohai	Makohai	delirioux	groove	1.4	2026-11-04	2026-10-25	31	-	3	610115	0	new	GPL-3.0	delirioux/makohai	010010
+estampie	ESTAMPIE	Drew Robinson	groove	0.4.0	2026-11-21	2026-10-25	48	1	6	610439	16	new	GPL-3.0	ocean/estampie	000111
+fizz	FIZZ	Quixotic7	groove	0.13.0	2026-11-15	2026-10-25	63	-	5	1042154	38	new	MPL-2.0	Quixotic7/FIZZ	000111
+matryoshka	Matryoshka	michael glaviano	synth	1.43.2	2026-12-14	2026-10-26	5	-	15	610615	783	new	GPL-3.0	glvno/matryoshka	000110
+loomfm1	Loom FM-1	Co-oscillator	groove	0.1.0	2026-10-18	2026-10-26	60	-	5	610086	0	old	GPL-3.0	Co-oscillator/Loom-FM-1	000011
+tastywaves	TastyWaves	marksweiss	synth	1.0.1	2026-10-26	2026-10-26	54	-	7	610110	0	old	GPL-3.0	marksweiss/tastywaves	000110
+arctic	Arctic Scream	PolarPatch	synth	2.2.1	2026-12-06	2026-10-26	663	77	8	614841	91	new	GPL-3.0	PolarPatch/Arctic-scream-FM-1	100110
+s1vave	S1Vave	Andrew GG	synth	2.0.1	2026-11-13	2026-10-26	766	57	21	610133	0	new	GPL-3.0	AndrewGG88/S1Vave	001110
+gator	GATOR	ivanvoid	synth	0.6	2026-10-17	2026-10-26	29	-	8	610019	0	old	GPL-3.0	npi3pak/fm1-gator	000011
+monohull	Monohull	Mark White	synth	0.2.0	2026-10-25	2026-10-26	11	-	1	610086	0	old	GPL-3.0	markterm/monohull	000011
+perf1	PERF-1	deamonSLINKY	groove	1.1.0	2026-11-25	2026-10-26	1149	136	21	611251	114	new	GPL-3.0	deamonSLINKY/PERF-1	010110
+j6	J6	JackieAlacrity2373	synth	1.4.0	2026-10-29	2026-10-27	147	-	2	611496	0	old	MPL-2.0	JackieAlacrity2373/fm1-j6	001110
+guitchordi	GuitChordi	Stoogs	chords	0.1.0-beta.1	2026-10-26	2026-10-27	136	19	4	609684	0	old	GPL-3.0	stoogs/guitchordi	000011
+ravel	Ravel	De-Pattern	groove	1.50.0	2026-12-14	2026-10-27	1115	53	39	609686	26	new	GPL-3.0	De-Pattern/Ravel_FM1	000010
+berlinan	Berlinan	Jiri Pisa	other	0.5.1	2026-10-27	2026-10-27	29	-	6	610108	0	old	GPL-2.0-or-later	jiripisa/fm1-berlinan	010011
+mnm1	MNM-1	Veff	groove	1.0.1	2026-10-27	2026-10-27	281	7	9	609649	0	old	GPL-3.0	galfaroth/mnm1	000010
+mope1	MOPE-1	slothpallas	synth	0.5.0	2026-11-21	2026-10-27	87	-	3	609657	0	old	GPL-3.0-only	slothpallas/mope-1	000011
+kitten	Kitten Synths	Black Kitten Devices	groove	2.8-kitten.15	2026-12-07	2026-10-28	227	21	8	610076	14	new	GPL-3.0	BlackKittenDevices/Kitten-Synths	000110
+nauclerus	Nauclerus	Mr. Roboto	groove	1.1.0	2026-11-21	2026-10-28	80	-	3	609649	108	new	GPL-3.0	Mr-Roboto/nauclerus	000010
+ptfm	PT/FM	hitosu	tracker	0.26	2026-10-28	2026-10-28	62	-	12	610019	7	old	GPL-3.0	hitosu/ptfm	000111
+spampy	SPAMPY	Spampy-Droid	groove	2.0	2026-12-14	2026-10-29	2018	227	9	610061	1	new	GPL-3.0	Spampy-Droid/SPAMPY-0.0-r949	000010
+spellbox	SPELLBOX	Philippe Jaccoud	synth	0.3	2026-10-28	2026-10-29	49	-	2	610110	0	old	GPL-3.0	pjac1810/spellbox	000011
+dungeontracker	Dungeon Tracker	Bourbon Weather	tracker	1.5	2026-11-04	2026-10-29	42	-	1	610090	0	old	GPL-3.0	BourbonWX/Dungeon-Tracker	000110
+nachtfahrt	NACHTFAHRT	Cranky Man	synth	1.0.2	2026-11-15	2026-10-29	1800	201	33	609851	3	new	GPL-3.0	FartyPants/fm1-nachtfahrt	110010
+daurade	Daurade	delirioux	groove	1.0.1-01d6bd0	2026-11-08	2026-10-29	56	-	3	610090	0	new	GPL-3.0	delirioux/daurade	000010
+luxr	LUXR	HOLODECK AUDIOTOOLS	drums	2026.12.12	2026-12-12	2026-10-29	19	-	6	610063	17	old	GPL-3.0	orbitator/LUXR	000010
+fmdj	FMDj	DEADACTIVE	tracker	2026.10.22	2026-10-22	2026-10-29	-	-	3	609849	0	old	GPL-3.0	DeadActive/FMDj	000000
+kwasub	K-WASUB	Omnipotard (Guizmoh)	synth	1.2.17b	2026-12-14	2026-10-29	1005	160	8	610280	29	new	GPL-3.0	Guizmoh/K-WASUB_Firmware_for_FM1	000110
+sill	Sill	delirioux	groove	1.0.4-c5cfe9e	2026-11-13	2026-10-29	149	-	2	610090	0	new	GPL-3.0	delirioux/sill	010010
+smileyface	Smileyface	pbarilla	synth	1.3.0-tutorialtime	2026-11-14	2026-10-30	270	15	0	611700	0	new	GPL-3.0	pbarilla/smileyface	001010
+vesper	VESPER	Fat Cat Studios	synth	2.0.3	2026-12-08	2026-10-30	399	48	3	611522	2	new	-	fatcatstudios-hub/vesper-fm1	100010
+penumbra	Penumbra	Lunar Eclipse Forge	synth	1.14	2026-11-30	2026-10-30	608	68	2	616835	28	new	GPL-3.0	MadMooneyham/Penumbra	110010
+jam	Jam Playground	Bob Perry	groove	1.2.0	2026-10-29	2026-10-30	48	-	0	609657	0	old	GPL-3.0	BunnyOrchard/jam-playground	000010
+xmod	XMOD	Kot Morderca	tracker	1.2.1	2026-11-13	2026-10-30	40	-	5	610313	0	new	GPL-3.0	KotMorderca/XMOD	000110
+sidj	SiDJ	thomasj (tubesockor)	other	1.5.1	2026-11-07	2026-10-30	22	-	5	609970	0	new	GPL-3.0	thomasj/fm1-sidj	000110
+hawkchua	hawk-chua	plieuwski	synth	2.1.9	2026-12-05	2026-10-30	44	-	1	610187	69	new	GPL-3.0	Plieuw/hawk-chua	000010
+bb1	BB1	Big Beat Studio	groove	2.4	2026-12-10	2026-10-30	-	-	0	610157	6	new	GPL-3.0	TexasRADIO/bb1-firmware	000110
+karma	KARMA	Ariel Muchnik	groove	3.1.6	2026-11-22	2026-10-30	1029	100	35	610092	29	new	GPL-3.0	eatyourgreensstudio-dotcom/karma-fm1	000110
+lsdjburrito	LSDJ Burrito	Dreamy_bacon	tracker	0.9.97	2026-11-08	2026-10-31	-	-	2	612489	0	new	GPL-3.0	dreamsofbacon/lsdj-burrito-src	000111
+fm1dock	fm1-dock	Joakim Eriksson	synth	1.1.3	2026-12-13	2026-11-01	1090	149	86	611118	197	new	GPL-3.0	joakimeriksson/fm1-dock	000010
+scintilla	Scintilla	Joakim Eriksson	synth	0.3.3	2026-11-25	2026-11-01	168	-	4	610131	6	new	GPL-3.0	joakimeriksson/scintilla-fm1	001011
+fm1sid	FM-1 SID	Joakim Eriksson	tracker	0.3	2026-10-25	2026-11-01	11	-	3	610110	15	old	GPL-3.0	joakimeriksson/fm1-sid	001011
+dark1	DARK-1	Polystellarflow	groove	1.0.7	2026-11-14	2026-11-01	879	90	10	610732	0	new	GPL-3.0	sparky480v/Dark-1	000010
+fm1trax	FM1-TRAX	jartificer	tracker	0.9.6	2026-12-03	2026-11-01	19	-	5	609661	3	new	GPL-3.0	jartificer/fm1-trax	000111
+wanderer	Wanderer	Nicholas James / Low Vision Music	synth	1.4.0	2026-11-02	2026-11-01	25	-	3	612196	1	old	GPL-3.0	spinnicholas/lvm-wanderer-fm1	000000
+rupture	RUPTURE	Joppe Sikken (SikkenWorks)	synth	2.1.5	2026-12-07	2026-11-01	26	-	2	610086	14	new	GPL-3.0	SikkenWorks/RUPTURE	000010
+pulhra	PULHRA	646timur-cell	groove	1.5.1	2026-10-22	2026-11-01	54	-	3	610086	0	old	GPL-3.0	646timur-cell/pulhra_main	000000
+amenity	Amenity	Presethead	drums	2.1.1	2026-11-15	2026-11-01	254	40	27	614938	3	new	GPL-3.0	ejtb76/amenity	000110
+arcturus	Arcturus S6	Zeptosecond DSP	synth	1.7	2026-11-01	2026-11-02	214	12	9	612196	0	old	GPL-3.0	zeptosecond-dsp/Arcturus-S6	110010
+kittenrack	Kitten Rack	Black Kitten Devices	synth	1.5.0	2026-11-15	2026-11-02	27	-	8	610223	8	old	GPL-3.0	BlackKittenDevices/kitten-rack	000110
+blop	Blop	Obsimo	chords	1.1.0	2026-11-03	2026-11-02	339	9	6	611496	0	old	GPL-3.0	OSR-Experiment/OSR-1	000010
+beetleblue	BEETLE BLUE	Joppe Sikken (SikkenWorks)	tracker	1.4.0	2026-11-26	2026-11-02	3	-	2	610583	1	new	GPL-3.0	SikkenWorks/BEETLE-BLUE	000100
+b1	B1	Joppe Sikken (SikkenWorks)	synth	5.9	2026-11-26	2026-11-02	32	-	5	610086	3	new	GPL-3.0	SikkenWorks/B1-Drawbar-Organ	000000
+clatter	CLATTER Pocket	allmyfriendsaresynths	drums	1.0.0	2026-11-03	2026-11-04	43	2	6	492084	0	any	GPL-3.0	clickysteve/clatter-pocket	010010
+choppah	CHOPPAH	Laurens Profittlich	drums	1.6	2026-11-23	2026-11-04	1595	410	32	616015	1177	new	MPL-2.0	profikid/fm1-break-choppah	000010
+veffbox	Veffbox	Veff	synth	0.11.0	2026-11-13	2026-11-04	27	-	4	609649	0	old	GPL-3.0	galfaroth/veffbox	000011
+b3organ	B3 ORGAN	R-Jeb	synth	0.7.4	2026-12-03	2026-11-05	121	13	8	621059	108	new	GPL-3.0	R-Jeb/setBfree-fm1	001111
+gio	GIO-1	Guinan	groove	0.3.1-beta	2026-11-17	2026-11-05	14	-	2	611496	2	old	MPL-2.0	GuinanNo1/fm1-gio	010011
+elixir	Elixir	Dan Majka	drums	1.7.1	2026-12-03	2026-11-05	367	38	25	610090	36	new	GPL-3.0	dmajka/elixir	000010
+dx747	DX747	Esben von Buchwald	synth	0.1	2026-11-06	2026-11-06	75	14	5	487988	0	any	GPL-3.0 + SDK exception	esbenvb/fm1-dx747	000111
+atlatl	Skiff Atlatl	LIkst4	groove	1.2.5	2026-11-21	2026-11-09	237	24	11	610433	60	new	GPL-3.0	LIkst4/skiff-atlatl	000110
+coqui	COQUI	saulofilho	groove	1.1.2	2026-11-25	2026-11-07	43	-	0	610183	9	new	GPL-3.0	saulofilho/coqui-fm1	000110
+artihive	ARTIHIVE	KHAV	synth	2.0.7	2026-11-29	2026-11-07	262	21	6	612230	50	new	GPL-3.0	KHAVld/ARTIHIVE	100010
+cultbox	CULTBOX	beatcult	groove	1.2	2026-11-05	2026-11-07	53	-	3	612225	0	new	GPL-3.0	beatcult/CULTBOX	000010
+piterfly	Piterfly	Piotr Wozniak	groove	1.2.9	2026-11-27	2026-11-09	8	-	1	610071	15	new	GPL-3.0	piotrwozniak/piterfly	000110
+sardine	Sardine	delirioux	groove	1.0.6	2026-11-08	2026-11-09	15	-	0	610286	0	new	GPL-3.0	delirioux/sardine	000010
+atek303	ATEK303	Animatek	synth	1.6.1	2026-12-01	2026-11-09	835	121	7	614938	18	new	GPL-3.0	animatek/FM1-Animatek	000110
+audiorouter	FM1 Audio Router	MAX RAVE	other	0.7.1	2026-12-12	2026-11-09	-	-	4	613178	12	old	MPL-2.0	maxravedj/fm1-audio-router	000001
+drumlab	Drumlab	pbarilla	drums	1.0.0-graduationday	2026-11-14	2026-11-09	182	41	7	611700	0	new	GPL-3.0	pbarilla/drumlab	000110
+mvance	JT-80x0	Kris (bk40-home)	synth	2.8.1	2026-11-22	2026-11-09	20	6	9	612366	48	new	GPL-3.0	bk40-home/M-vance	000110
+patchwerk	Patchwerk	Matt Kuebrich	synth	1.0.3	2026-11-08	2026-11-09	92	3	15	612887	15	new	GPL-3.0	MattKuebrich/patchwerk	000110
+remotefm1	RemoteFM1	Quixotic7	synth	0.4.1	2026-12-05	2026-11-09	33	-	74	614938	153	new	MPL-2.0	Quixotic7/RemoteFM1	000101
+compas	Compas	Big Beat Studio	groove	1.4	2026-12-11	2026-11-09	-	-	0	610086	47	new	GPL-3.0	TexasRADIO/compas-firmware	000010
+rhythmer	Rhythmer	Jazzy Rhythmer	groove	0.1.1-beta3	2026-11-07	2026-11-09	-	-	21	828061	11	new	GPL-3.0	JazzyRhythmer/Rhythmer	000111
+mikufm	Miku-FM	Michael Perry	synth	0.9	2026-11-19	2026-11-09	-	-	5	612223	20	new	GPL-3.0	MichaelAPerry/MIKU-FM1	000011
+echofield	ECHOFIELD	PhilipsKnobs	synth	0.2.15	2026-11-17	2026-11-09	520	70	29	611490	4	new	MIT	Philip-Bos/echofield-fm1	000111
+ombak	Ombak	Lunar Eclipse Forge	synth	1.3	2026-11-23	2026-11-09	95	13	0	609697	1	new	GPL-3.0	MadMooneyham/Ombak	110010
+xenolith	XENOLITH	Unit_v743	synth	1.0	2026-11-10	2026-11-10	8	-	0	611496	4	new	GPL-3.0	CaptainChronosis/XENOLITH	000000
+hungrytravis	Hungry Travis	Trust This Mechanism	other	2026.11.10	2026-11-10	2026-11-10	16	3	0	609657	0	old	GPL-3.0	adamcharleswilsonmusic-code/Hungry-Travis	000000
+fmfam	FM-FAM	David Amo	groove	0.3.1	2026-11-12	2026-11-10	39	6	5	614684	0	new	MPL-2.0	davidamomusic/fm-fam	000111
+jamtrack	JAMTRACK	PhilipsKnobs	groove	0.2.3	2026-11-09	2026-11-10	481	95	16	611490	1	new	MIT	Philip-Bos/jamtrack-fm1	000111
+quartet	Quartet	MammothCheese	groove	3.2	2026-11-27	2026-11-10	30	-	1	612230	75	new	GPL-3.0	MammothCheese/quartet	000010
+keystepone	keySTEP ONE	dzwerg	groove	0.5.42	2026-11-10	2026-11-10	4	-	1	611496	0	old	MPL-2.0	dzwerg/keySTEP-ONE	000001
+rambeaver	RAMBEAVER	Trust This Mechanism	other	745-hub	2026-11-11	2026-11-11	21	-	1	609657	0	old	GPL-3.0	adamcharleswilsonmusic-code/RAMBEAVER	000000
+mpyre	M-PYRE	History Of Sky	groove	1.0.3	2026-11-10	2026-11-11	283	32	26	610059	0	new	GPL-3.0	HistoryOfSky/m-pyre	000110
+assid	ASS-ID	altessproduction	groove	1.0	2026-11-11	2026-11-11	134	23	2	614938	0	new	GPL-3.0	altessproduction/ASS-ID_FM1	000010
+sloopdub	sloop-DUB	altessproduction	groove	1.8	2026-11-20	2026-11-11	464	86	9	609936	6	new	GPL-3.0	altessproduction/sloop-dub-fm1	000110
+fm1amy	fm1-amy	Dan Ellis	synth	0.1.0	2026-11-10	2026-11-11	12	-	2	609684	0	new	GPL-3.0	dpwe/fm1-amy	000111
+satie1	SATIE-1	OCKM Studio	groove	0.1.3-beta	2026-11-10	2026-11-11	373	67	7	610732	0	new	GPL-3.0	OCKM-STUDIO/SATIE-1	000011
+guru600	Guru-600	Marc Masse	synth	1.8.0	2026-12-10	2026-11-11	758	72	21	695828	48	new	GPL-3.0	MarcGoudy/guru-600	000110
+playa	PLAYA	JFS	synth	0.1	2026-11-10	2026-11-11	1	-	1	690163	0	new	GPL-3.0	juan-ms2lab/playa	000001
+trumpagotchi	Trumpagotchi	Trust This Mechanism	other	1.0.1	2026-11-11	2026-11-10	82	8	5	609657	0	old	GPL-3.0	adamcharleswilsonmusic-code/Trumpagotchi	000010
+krisjangle	Kris Jangle	w33tSnx	other	0.18	2026-12-09	2026-11-10	5	-	1	614938	67	new	MPL-2.0	doohinkus/kris-jangle	000011
+cord	CORD	Chase DeAnda	chords	1.0.3	2026-11-09	2026-11-11	50	6	4	610401	0	new	GPL-3.0	chasedeanda/cord-fm1	000010
+pocketband	Pocket Band	elpabl0	groove	0.4	2026-11-11	2026-11-11	17	1	0	610076	0	new	GPL-3.0	elpabl0/pocketband	000011
+mightyarp	Mighty Arp	Moby Pixel	synth	1.5	2026-11-16	2026-11-11	10	1	3	614938	3	new	MPL-2.0	NickCulbertson/FM1-Mighty-Arp	000010
+dubbox	DUB-BOX	altessproduction	other	1.0.9	2026-11-14	2026-11-11	22	6	2	613178	0	new	MPL-2.0	altessproduction/DUB-BOX-FM1	000010
+fm1sf2	fm1-sf2	mwedmark	synth	1.2.0	2026-11-19	2026-11-11	1	1	4	492084	37	any	-	mwedmark/fm1-sf2	000110
+deepfield	DEEP FIELD	Kyle McCann	synth	1.11	2026-11-17	2026-11-11	20	-	1	616909	18	new	MPL-2.0	WisestWizard/deepfield	000010
+splitmilk	SPLITMILK	MammothCheese	synth	1.0	2026-11-11	2026-11-12	18	-	1	612236	0	new	GPL-3.0	MammothCheese/SPLITMILK	000010
+argo	Argo	echoe	groove	1.8.8	2026-12-13	2026-11-12	10	-	6	610286	32	new	GPL-3.0	echoe/argo_fm1	000110
+kriechstrom	KRIECHSTROM	Grigorii Bezborodov	groove	0.6	2026-12-12	2026-11-12	57	-	2	610286	32	new	GPL-3.0	Xforsa/kriechstrom	000111
+paperlagoon	PaperLagoon	hacha	synth	1.1	2026-11-14	2026-11-13	31	-	0	614938	4	new	GPL-3.0	hacha/paperlagoon	010010
+tack	Tack	oikoaudio	drums	0.15.0	2026-11-14	2026-11-13	5	-	2	611496	1	new	GPL-3.0	oikoaudio/tack	000011
+manifold	Manifold	stets43	synth	1.1.0	2026-12-11	2026-11-13	104	16	6	611496	67	new	MPL-2.0	stets43/Manifold	010010
+loafbreaker	LOAF BREAKER	FLEXOR	drums	0.9.132	2026-12-14	2026-11-13	1408	310	19	621478	503	new	MPL-2.0	FLEXOR-R/loaf-breaker	000111
+fm1midimania	FM-1 Midi-Mania	Shan-Sherif	other	0.9.4	2026-11-20	2026-11-13	-	-	2	610635	6	new	GPL-3.0	shan-sherif/fm-1-midi-mania	000111
+fm1yoga	FM1 YOGA	Michael Milz	other	1.0	2026-11-13	2026-11-13	28	-	0	614938	0	new	MPL-2.0	michamilz/fm1-yoga	000010
+hadal1	HADAL-1	Polystellarflow	other	1.0.1	2026-11-15	2026-11-13	540	109	5	611496	1	new	MPL-2.0	sparky480v/hadal-1	010010
+agtdeck	AGTDECK	Kevin Elliott	other	0.6.3	2026-11-13	2026-11-13	-	-	7	612222	0	new	GPL-3.0	kevinelliott/fm-1-agent-deck	000111
+clavioline	Clavioline	MammothCheese	synth	1.3	2026-11-13	2026-11-13	-	-	1	612218	6	new	GPL-3.0	MammothCheese/clavioline	000010
+rhytmsec1	RHYTM-SEC-1	James Hampshire	groove	1.4.3	2026-11-24	2026-11-12	38	4	2	610181	3	new	GPL-3.0	hamperj/rhytm-sec-1	000010
+rakt	RAKT	Chase DeAnda	groove	0.1.8	2026-11-13	2026-11-13	9	-	2	610401	0	new	GPL-3.0	chasedeanda/rakt-fm1	000011
+lrry	L/RRY	OSCILL/R	synth	0.3.3-beta	2026-12-12	2026-11-13	-	-	5	616123	17	new	GPL-3.0	oscillr/LRRY	000111
+manta	Manta	delirioux	groove	1.1	2026-11-15	2026-11-13	41	6	1	610090	6	new	GPL-3.0	delirioux/manta	010010
+adrift	Adrift	Romain Guy	synth	0.4.0	2026-11-15	2026-11-13	69	-	5	614938	22	new	MPL-2.0	romainguy/adrift	000011
+aislingfx1	AISLING FX-1	CU_STE	other	1.1	2026-11-16	2026-11-13	8	4	0	609666	12	new	GPL-3.0	stephencummins/fx1-aisling	000010
+drumtonic	Drumtonic	Federico Ciapi	drums	0.9.10	2026-12-07	2026-11-13	-	-	5	613179	15	new	GPL-3.0	fc79/drumtonic	000011
+arpwav09	ARP WAV 09	Wav.09.02	synth	1.0.9	2026-12-04	2026-11-14	54	-	1	612495	198	new	GPL-3.0	wav0902/wav-fm1	000010
+golf	Golf	BARNIR	synth	1.0	2026-11-14	2026-11-14	20	-	3	616003	0	new	MPL-2.0	barnierg76/golf-fm1	000000
+tekstuur	Tekstuur	BARNIR	synth	2.0	2026-11-14	2026-11-14	1	-	3	616003	0	new	MPL-2.0	barnierg76/tekstuur-fm1	000000
+kurzhaar	Kurzhaar, der Basshund	JazzMasterT	synth	1.2	2026-12-09	2026-11-15	11	-	1	612254	4	new	GPL-3.0	kurzhaar168/kurzhaar	000010
+miniju08	Mini-Ju08	Stephane Schmitz	synth	08-1.00	2026-11-11	2026-11-12	39	3	1	610086	5	new	GPL-3.0	eldontyrellcorp/Mini-Ju08	000010
+atlatltheatltuner	Atl-Atl: The Atltuner	Jason Scheirer	other	0.8	2026-11-15	2026-11-16	-	-	0	610152	17	new	GPL-3.0	jasonbot/atl-atl	000011
+minigrain	Mini-Grain	eldontyrellcorp	synth	1.0.0	2026-11-15	2026-11-16	17	-	0	610086	5	new	GPL-3.0	eldontyrellcorp/Mini-Grain	000010
+mvsynth2	M-Vsynth2	Kris (bk40-home)	synth	1.7	2026-12-13	2026-11-16	139	53	10	612367	23	new	GPL-3.0	bk40-home/M-Vsynth2	000110
+trapstationos	TRAPSTATION OS	Schlensog Audio Lab	groove	1.1.0.3	2026-12-14	2026-11-16	27	5	2	610118	10	new	GPL-3.0	sog-maker/trapstation-os	000000
+astra	Astra	Michael Perry	synth	0.1	2026-11-13	2026-11-16	8	-	0	612218	0	new	GPL-3.0	MichaelAPerry/ASTRA-FM-1	000011
+glitch	glitch	saulofilho	groove	2.0.2	2026-11-15	2026-11-16	106	13	0	610183	23	new	GPL-3.0	saulofilho/glitch	000010
+quartz	QUARTZ	f0nski	groove	0.11	2026-11-26	2026-11-16	28	-	3	614938	212	new	GPL-3.0	F0nski/quartz	000011
+fmav1	FMav-1	wootrop & gpix	synth	0.6.4	2026-11-20	2026-11-16	9	-	0	612224	9	new	GPL-3.0	wootr0p/fmav1	000001
+juicy	Juicy	Daniel Gilbert	groove	0.1	2026-11-15	2026-11-16	5	-	0	612237	4	new	GPL-3.0	DanielGilbert/Juicy	000011
+fmlarynx	FMLarynx	Presethead	synth	0.4.2	2026-11-15	2026-11-16	-	-	2	614938	1	new	GPL-3.0	ejtb76/FMLarynx	000011
+fernbedienung	Fernbedienung	Kabelmaier	other	1.2	2026-11-23	2026-11-16	-	-	1	617535	13	new	GPL-3.0	DPangerl/fernbedienung	000000
+visceratape	VISCERA:TAPE	De-Pattern	other	2.9.2	2026-11-22	2026-11-16	8	-	6	483892	29	any	-	De-Pattern/viscera	000010
+beiwagen	Beiwagen	Kabelmaier	other	0.2	2026-11-16	2026-11-16	-	-	1	617531	9	new	GPL-3.0	DPangerl/beiwagen	000001
+fm1chimeravocal	FM-1 Chimera Vocal	Shan-Sherif	synth	1.1.1	2026-11-25	2026-11-16	334	80	13	616003	12	new	-	shan-sherif/fm-1-chimera-vocal	000110
+orgigs	OrGigs	Bobo	other	1.5	2026-11-25	2026-11-16	-	-	1	612224	7	new	GPL-3.0	orgelbobo/orgigs	000010
+dabke	DABKE	STUDIOMORPHIK	groove	0.41-beta	2026-12-04	2026-11-16	165	38	1	614938	87	new	MPL-2.0	wissamsader/dabke	000011
+obssynthfm1	ObsSynth FM-1	Orian Beltrame	synth	0.2.0	2026-11-15	2026-11-16	-	-	1	609649	4	new	GPL-3.0	orianbsilva/obssynth-fm1	000011
+evilgenius	EVIL GENIUS	Quixotic7	groove	0.1.4	2026-11-17	2026-11-16	56	12	3	1042154	29	new	MPL-2.0	Quixotic7/evilgenius	000111
+nccnovationcircuitcompan	NCC  Novation Circuit Companion	Fenderberg	synth	0.7	2026-11-15	2026-11-16	18	5	17	610090	12	new	GPL-3.0	fenderberg/fm1-nc-companion	000111
+bluesbox	Blues Box	Brian Provost	groove	2.4.2	2026-12-07	2026-11-16	119	21	6	612228	88	new	GPL-3.0	provostprovost/blues	000010
+conductor	CONDUCTOR	MammothCheese	groove	1.0	2026-11-17	2026-11-17	20	-	2	612228	9	new	GPL-3.0	MammothCheese/conductor	000010
+quantumgammawave	Quantum GammaWave	Guille Lauria	groove	3.4.30	2026-12-14	2026-11-17	48	-	9	610871	1854	new	GPL-3.0	Guillel51/Quantum-GammaWave	000110
+yehnah	Yehnah	Mello-D	groove	0.1.0	2026-11-16	2026-11-17	11	-	8	701460	37	new	GPL-3.0	Mello-D/yehnah	000011
+cursedos	cursed os	cursedsound	groove	0.21.0	2026-12-11	2026-11-17	77	3	2	658964	16	any	GPL-3.0	cursedsound-music/CS_FM1	000111
+stallion	Stallion	Eberon Limited (John Gorman)	synth	1.1	2026-11-17	2026-11-17	15	-	5	614491	5	new	GPL-3.0	EberonLtd/stallion-fm1	000110
+vnl1	VNL-1	pianomansam	groove	0.9.2	2026-11-15	2026-11-17	78	26	4	614938	8	new	GPL-3.0	pianomansam/fm1-vnl	010011
+moss1	MOSS-1	Theo Wecker	synth	1.0	2026-11-14	2026-11-17	98	24	0	614938	1	new	MPL-2.0	theowecker/fm1-moss	000010
+ruido	Ruido	Miguel Hernandez Domenech	synth	0.9.0	2026-12-07	2026-11-17	172	24	1	614310	34	new	GPL-3.0	miguelhd/ruido	000001
+fmkick	FM-KICK	David Amo	drums	0.5.1	2026-11-19	2026-11-17	7	-	0	614938	17	new	MPL-2.0	davidamomusic/fm-kick	000111
+ambpond	amb-pond	superxor	synth	0.1.2	2026-11-17	2026-11-17	107	34	0	616003	8	new	MPL-2.0	superxor/amb-pond	010011
+morse	MORSE	Da-Wei Lee	other	0.8	2026-11-18	2026-11-17	-	-	0	616003	19	new	GPL-3.0	daviddwlee84/fm1-morse	000111
+darkfunkdurcalsynt	Dark Funk Durcal Synt	Polaris Sound Lab	groove	1.8.2-dfd12	2026-12-02	2026-11-17	132	36	0	613607	31	new	GPL-3.0	drophlex/dark-funk-durcal-synt-fm1	000110
+andromeda	ANDROMEDA	Polaris Sound Lab	groove	1.8.2-an3-r9	2026-12-02	2026-11-17	263	48	1	613607	18	new	GPL-3.0	drophlex/ANDROMEDAFM1	010010
+samsara	SAMSARA	Tomorrow's Man	synth	1.0.0	2026-11-17	2026-11-17	49	10	0	614938	6	new	MPL-2.0	tomorrowsman/fm1-samsara	010010
+fm1tonic	FM1 TONIC	Luigi Rossi	groove	1.9.13	2026-12-14	2026-11-18	68	28	4	609684	56	new	GPL-3.0	luigirossi-music/fm1-tonic	000110
+dp3oyb	DP3OYB	DP3OYB	groove	1.2.0	2026-12-11	2026-11-18	28	-	0	610286	75	new	GPL-3.0	DP3OYB/DP3OYB	000010
+plissken	Plissken	OscarDad	synth	0.32	2026-11-26	2026-11-18	-	-	1	614938	44	new	MPL-2.0	dustekin/plissken	000001
+sy1	SY1	Fenderberg	synth	1.0.0	2026-11-21	2026-11-18	13	-	24	616003	46	new	MIT	fenderberg/fm1-sy1	000110
+dayvx	DAYV-X	Repoman	groove	0.1.1	2026-11-12	2026-11-18	5	-	0	610286	0	new	GPL-3.0	halfman73/dayv-x	000011
+zenith1	ZENITH-1	Polystellarflow	other	1.0	2026-11-18	2026-11-18	228	36	1	614938	2	new	MPL-2.0	sparky480v/zenith-1	010010
+u0u	U0U	@Y_oulisse	drums	0.4	2026-11-20	2026-11-18	-	-	1	610286	35	new	GPL-3.0	youlisse/U0U	000011
+h1	h1	Jake Handy	synth	0.4.0	2026-11-27	2026-11-18	2493	712	62	616099	173	new	MIT	jakehandy/h1	000111
+fm1zx	FM-1 ZX	Orest Kulik	other	1.3.0	2026-11-27	2026-11-18	-	-	2	616099	140	new	GPL-3.0	okulik/fm1-zx	000010
+orbita	ORBITA	Polaris Sound Lab	synth	2.0.15	2026-12-06	2026-11-18	48	16	1	610286	49	new	GPL-3.0	drophlex/ORBITA	010010
+textura	Textura	Leonardo Mirabal	synth	0.3.3	2026-12-13	2026-11-18	106	25	2	612224	139	new	GPL-3.0	leonardoMirabal/textura	000011
+valle	Vallee	tammygucci	groove	1.1	2026-11-29	2026-11-19	54	6	2	610511	176	new	GPL-3.0	tammygucci/valee	000110
+dfdacidengine	DFD ACID ENGINE	Polaris Sound Lab	synth	1.8.2-da2-r14	2026-12-02	2026-11-19	127	33	1	613607	39	new	GPL-3.0	drophlex/DFD-ACID-ENGINE	000010
+neon	NEON	Neon Summers	groove	0.2	2026-11-20	2026-11-19	232	47	1	610286	6	new	GPL-3.0	LotionOnTheSkin/NEON	000011
+sq80	SQ-80	Leonardo Lopez Chavira	synth	128-test	2026-11-24	2026-11-19	41	3	4	614938	10	new	MIT	leonardolopezchavira/sq80-fm1	000111
+loopheads	LOOPHEADS	Jaak St-Jaaques	synth	0.1.3	2026-12-10	2026-11-19	15	4	0	612227	13	new	GPL-3.0	jaak-stjaaques/LOOPHEADS-public	000011
+pingos1	PING OS-1	PING AUDIO	groove	1.0.2	2026-11-27	2026-11-19	128	12	9	611490	12	new	MPL-2.0	PINGAUDIO/PING-OS-1	000110
+metronome	METRONOME	Da-Wei Lee	other	0.4	2026-11-20	2026-11-19	-	-	1	616003	14	new	GPL-3.0	daviddwlee84/fm1-metronome	000111
+castletunia	Castletunia	Brian Provost	groove	1.4.2	2026-12-03	2026-11-20	95	20	1	612227	77	new	GPL-3.0	provostprovost/castletunia	000010
+tether	Tether	utopick	other	1.0	2026-12-06	2026-11-20	-	-	1	612223	175	new	MIT	utopick/fm1-pocket	000000
+clairpiano	Clair Piano	Simon Tokumine	synth	1.0.1	2026-11-20	2026-11-20	20	-	0	616059	5	new	MPL-2.0	tokumine/fm1-claire-piano	000010
+burgerstudiofm1	Burger Studio FM-1	Maker Hip (Hippie Maker)	drums	1.8.2-bs24	2026-12-04	2026-11-20	-	-	0	610286	106	new	GPL-3.0	perawoga2-coder/Fm1sampa	000100
+fm1800	FM1-800	morbious22	synth	0.12.5	2026-11-20	2026-11-20	94	20	1	610286	39	new	GPL-3.0	morbious22/FM1-800	000011
+viber	Viber	Anto	groove	1.2	2026-11-22	2026-11-20	34	4	0	610443	21	new	GPL-3.0	ant25fr/viber	000110
+sillage	Sillage	T-TAURI	groove	3.9.1	2026-12-08	2026-11-21	193	49	13	610403	57	new	GPL-3.0	lelacnoir-lab/Sillage	000110
+basssomething2	Bass Something 2	John Brown	synth	0.9.5	2026-11-30	2026-11-21	84	22	5	616816	69	new	MPL-2.0	imijes/bass-something-2	000011
+chordrun	CHORD RUN	swtdr34mz (based on Blop by Obsimo)	chords	2.8.0	2026-12-12	2026-11-21	30	4	0	890644	44	new	GPL-3.0	swtdr34mz-afk/CHORD_RUN	000010
+volna	Volna	M_Bougrimoff	synth	1.1	2026-11-21	2026-11-21	9	-	1	612039	4	new	GPL-3.0	MaxMaximoff/volna	000100
+insertcoin	INSERT COIN	swtdr34mz (based on Blop by Obsimo)	chords	0.10.0	2026-12-12	2026-11-21	33	3	0	616059	23	new	GPL-3.0	swtdr34mz-afk/INSERT_COIN	000011
+alter	ALTER	Forban5929	groove	1.1	2026-11-24	2026-11-21	191	36	3	610286	78	new	GPL-3.0	Forban5929/Alter-FM1	000110
+grainpiano	GRAIN PIANO	swtdr34mz	synth	1.6.0	2026-12-12	2026-11-22	219	55	2	616059	36	new	GPL-3.0	swtdr34mz-afk/GRAIN_PIANO	000010
+tangram	Tangram	Mr. Roboto	other	1.0	2026-11-21	2026-11-22	11	-	1	610108	8	new	-	Mr-Roboto/fm1-tangram	010010
+shifl	shifl	Char Baba	groove	1.0.0	2026-11-18	2026-11-22	-	-	2	610037	7	new	GPL-3.0	schwartzworld/shifl	000110
+opdream	OP dream	James	groove	1.2.3	2026-11-18	2026-11-22	5	-	0	610438	10	new	GPL-3.0	bertrandhustle2/skiff	000000
+araminta	Araminta	Wulgaren	groove	6.0	2026-12-14	2026-11-22	17	4	18	610151	184	new	GPL-3.0	Wulgaren/Araminta	000110
+sixmachines	SIX MACHINES	swtdr34mz	drums	0.2.0	2026-12-12	2026-11-22	32	4	0	616059	30	new	MPL-2.0	swtdr34mz-afk/SIX_MACHINES	000011
+offworld	OFFWORLD	swtdr34mz	synth	0.6.0	2026-12-12	2026-11-22	653	179	29	616059	19	new	MPL-2.0	swtdr34mz-afk/OFFWORLD	000011
+rhinotiger	RhinoTiger	hacha	synth	1.3	2026-12-05	2026-11-22	196	71	7	616003	102	new	GPL-3.0	hacha/rhinotiger	010010
+abyss	ABYSS	Tentacle	synth	1.3	2026-12-11	2026-11-22	140	52	2	610299	54	new	GPL-3.0	Tentacletunes/abyss	000010
+strangersynth	STRANGER SYNTH	swtdr34mz	synth	0.10.1	2026-12-09	2026-11-22	358	67	1	616059	29	new	MPL-2.0	swtdr34mz-afk/STRANGER_SYNTH	000011
+flat20	FLAT-20	Brandon Matthews	synth	0.6.0	2026-12-14	2026-11-22	61	14	4	612226	30	new	GPL-3.0	thenewwazoo/FLAT-20	000011
+mb1	MB-1	Leonardo Lopez Chavira	synth	0.25.1	2026-11-25	2026-11-23	22	-	0	614938	67	new	MIT	leonardolopezchavira/minibrute-fm1	000111
+bourdon	BOURDON	Kevin Sint	synth	0.41	2026-12-11	2026-11-23	7	-	0	616003	157	new	GPL-3.0	kevinsint/bourdon	000001
+collapse	COLLAPSE	swtdr34mz	drums	0.6.0	2026-12-12	2026-11-23	41	3	1	616059	26	new	MPL-2.0	swtdr34mz-afk/COLLAPSE	000011
+mumble	Mumble	Kiryl Dziamura	synth	0.1.1	2026-11-23	2026-11-23	10	-	0	616059	111	new	GPL-3.0	kdziamura/fm1-mumble	000011
+mvaneyard	mvane yard	Enkerli	chords	0.20	2026-12-04	2026-11-23	1	1	3	616059	172	new	GPL-3.0	Enkerli/mvane-yard	000101
+mightyarcade	Mighty Arcade	Moby Pixel	other	1.0	2026-11-23	2026-11-23	56	14	2	614938	36	new	MPL-2.0	NickCulbertson/FM1-Mighty-Arcade	000010
+a22	A22	A22	synth	1.0.1	2026-12-09	2026-11-23	92	22	18	616816	425	new	MIT	abektes/a22	000010
+prophet67	PROBLEM 6	swtdr34mz	synth	1.8.0	2026-12-12	2026-11-23	17	9	6	616059	29	new	MPL-2.0	swtdr34mz-afk/PROBLEM-6	000010
+rdpno	RDPNO	R-Jeb	synth	0.3.3	2026-11-23	2026-11-23	57	28	1	612293	52	new	GPL-3.0	R-Jeb/rdpno-fm1	000101
+bgirlfm1	bgirl-fm1	Doug Smith (dougbtv)	groove	0.0.2	2026-11-24	2026-11-24	12	-	1	610286	216	new	GPL-3.0	track-forge/bgirl-fm1	000011
+brussels	BRUSSELS	Piknik Elektronik	groove	0.9.2	2026-11-24	2026-11-24	7	-	0	610117	5	new	GPL-3.0	fadyOne/brussels-fm1	000111
+fm1pockettutor	FM1 Pocket Tutor	Wellington Saam	other	0.7	2026-11-23	2026-11-24	3	-	0	266094	12	new	GPL-3.0	wellingtonsaam/fm1-pocket-tutor	000001
+dg5	DG-5	ZIGGY (DGS)	synth	0.5.1	2026-11-23	2026-11-24	12	-	1	614757	65	new	GPL-3.0	vincentzsk-prod/dog5	000011
+gwaan1	GWAAN-1	FEDLIC TOKYO	synth	0.4.3	2026-11-24	2026-11-24	5	-	0	616231	12	new	MIT	fedlic/fm1-gwaan1	010001
+nanofreak	Nano Freak	Virus Installer	synth	3.0.1	2026-11-23	2026-11-24	6	-	2	610220	67	new	GPL-3.0	Virusiinstaller/nano-freak-fm1	000000
+kicksidesidekick	KickSide SideKick	Kyle Silverstein	chords	1.0.2	2026-12-04	2026-11-24	13	4	0	611527	119	new	GPL-3.0	kjs4discovery/kicksidesidekick	000000
+pvox	P-Vox	Hans Volt	synth	1.3p-7869-fm1	2026-12-01	2026-11-24	59	23	1	610139	25	new	GPL-3.0	HanzVolt/P-Vox	000110
+boopbox	BoopBox	Josh McFarlin	groove	1.9.10	2026-11-23	2026-11-24	40	2	2	610283	92	new	GPL-3.0	Josh-McFarlin/boopbox	000110
+baile	BAILE	saulofilho	tracker	0.4	2026-12-03	2026-11-24	7	3	2	610280	45	new	GPL-3.0	saulofilho/baile-fm1	000011
+openvalive	OpenVALive	Tom-Rfid	groove	0.3.4	2026-12-12	2026-11-27	12	-	1	616895	165	new	MIT	Tom-Rfid/OpenVALive_FM-1	000011
+ravefm2	RAVE FM 2	Maxime	groove	2.0	2026-11-21	2026-11-24	117	38	11	611020	6	new	GPL-3.0	MorrisKraken/ravefm2	000000
+gabberkix	GABBERKIX	Presethead	drums	1.1.0	2026-11-25	2026-11-24	104	34	3	614938	34	new	GPL-3.0	ejtb76/gabberkix	000110
+obscuraline	Obscura Line	MammothCheese	other	1.1	2026-11-29	2026-11-25	5	-	0	612225	22	new	GPL-3.0	MammothCheese/obscuraline	000010
+fmy262	FMY262	Mr. Tracy Evans	tracker	0.8.3	2026-11-25	2026-11-25	-	-	0	616231	16	new	GPL-2.0	jpark-spec/fmy262	000011
+zodiac	Zodiac	CU_STE	synth	1.0.0	2026-11-23	2026-11-25	5	-	0	616231	50	new	GPL-3.0	stephencummins/fm1-zodiac	000010
+rand	RAND	swtdr34mz	drums	1.2.0	2026-12-12	2026-11-25	82	16	4	616231	20	new	MPL-2.0	swtdr34mz-afk/RAND	000010
+fm1again	FM-1 Again	PolarPatch	groove	1.0.7	2026-11-26	2026-11-25	42	3	2	834068	48	new	GPL-3.0	PolarPatch/FM-1-Again	000110
+stack	STACK	Maker Hip (Hippie Maker)	groove	4.22-beta	2026-12-02	2026-11-25	-	-	0	616231	87	new	MPL-2.0	perawoga2-coder/stack	000011
+afterimages	After Images	TheGrizard	synth	3.11	2026-12-06	2026-11-25	199	50	0	616059	107	new	MPL-2.0	TheGrizard/After-Images	010010
+telegram101	Telegram 101	Big Beat Studio	synth	857	2026-11-23	2026-11-25	-	-	0	610313	4	old	GPL-3.0	TexasRADIO/telegram-101-fm1-firmware	000000
+freitakt	FREITAKT	StripedBear	groove	1.1.0	2026-12-09	2026-11-25	105	29	3	609649	107	new	GPL-3.0	StripedBear/freitakt	000110
+monsun	MONSUN	swtdr34mz	synth	0.3.0	2026-12-12	2026-11-26	22	4	0	616231	21	new	MPL-2.0	swtdr34mz-afk/MONSUN	000011
+fm1hero	FM1-Hero	mlwilki	other	0.1.4	2026-11-26	2026-11-26	67	24	0	610131	20	new	GPL-3.0	mlwilki/FM1-Hero	000011
+ba55	BA-55	swtdr34mz	synth	0.4.0	2026-12-12	2026-11-26	8	-	0	616231	42	new	MPL-2.0	swtdr34mz-afk/BA-55	000011
+modularone	Modular One	Alexis Arakis (Bungle Society)	synth	0.5.9-beta	2026-12-14	2026-11-26	9	-	8	609666	4	new	GPL-3.0	bunglesociety/modular-one	000011
+modularkoi	Modular Koi	Alexis Arakis (Bungle Society)	synth	0.1.3-beta	2026-11-26	2026-11-26	1	1	0	610090	4	new	GPL-3.0	bunglesociety/modular-koi	000011
+modularcompagnonfm1	Modular Compagnon FM-1	Alexis Arakis (Bungle Society)	synth	0.9.3-beta	2026-11-26	2026-11-26	-	-	0	610090	5	new	GPL-3.0	bunglesociety/modular-compagnon-fm1	000011
+modularlandscape	Modular Landscape	Alexis Arakis (Bungle Society)	synth	0.4.2	2026-11-26	2026-11-26	8	-	0	610090	4	new	GPL-3.0	bunglesociety/modular-landscape	000011
+aurora	Aurora	Andrew D'Amelio	groove	1.4	2026-11-26	2026-11-26	253	73	3	610191	22	new	GPL-3.0	andrewdamelio/aurora-fm1	010010
+fikhs	FIKH-S	swtdr34mz	synth	0.5.0	2026-12-12	2026-11-26	150	43	2	616231	28	new	MPL-2.0	swtdr34mz-afk/FIKH-S	000011
+mdma	MDMA	mdmarinato	groove	0.5.7	2026-11-26	2026-11-26	41	4	0	612218	40	new	GPL-3.0	mdmarinato/MDMA	000001
+cozyfm1games	cozy-fm1-games	Gas (gaskb)	other	0.9.4	2026-12-12	2026-11-27	17	17	0	612255	26	new	GPL-3.0	gaskb/cozy-fm1-games	000001
+fm1gta	FM1_GTA	mlwilki	other	0.7.0	2026-11-27	2026-11-27	10	-	0	610131	10	new	GPL-3.0	mlwilki/FM1_GTA	000011
+gargoyle	GARGOYLE	swtdr34mz	synth	0.2.0	2026-12-12	2026-11-27	61	16	0	616231	47	new	MPL-2.0	swtdr34mz-afk/GARGOYLE	000011
+fm1gtamultiplayer	FM1-GTA Multiplayer	mlwilki	other	0.2.2	2026-11-27	2026-11-28	7	-	3	616816	25	new	GPL-3.0	mlwilki/FM1_GTA_multiplayer	000011
+bbljambox	BBL JAM BOX	Blairy (blairysbeatlab)	groove	1.0.1	2026-11-28	2026-11-28	31	2	12	610101	45	new	GPL-3.0	UnkleBlairy/BBL-JAM-BOX	000000
+noeulim	Noeulim	Uendeligh	synth	1.1	2026-12-06	2026-11-28	5	-	1	609657	12	new	GPL-3.0	Uendeligh/noeulim-fm1-source	000010
+nyma	NYMA	Tentacle	synth	2.3	2026-12-12	2026-11-28	228	97	4	610299	128	new	GPL-3.0	Tentacletunes/nyma	000010
+vizardfm	VizardFM	Hadrien Jouet	other	1.0.2	2026-12-08	2026-11-28	6	-	3	616708	147	new	MPL-2.0	grownseed/vizardfm	000010
+reel1	REEL-1	Ruben Bass	other	5.0	2026-12-02	2026-11-29	14	-	0	614938	8	new	MPL-2.0	rubenbass/fm1-reel1	000000
+coastline	Coastline	Roger Klaveness	synth	0.1.8	2026-12-10	2026-11-29	7	-	1	616816	57	new	MPL-2.0	rogerkl/coastline	000011
+sm87	sm-87	Roger Klaveness	groove	0.1.8	2026-12-10	2026-11-29	-	-	0	616816	25	new	MPL-2.0	rogerkl/sm-87	000011
+fadedsignal	Faded Signal	A.V. (AveyCole)	synth	3.7	2026-12-03	2026-11-30	235	67	4	612343	93	new	GPL-3.0	aveycole/faded-signal-fm1	000010
+seamonsterchoir	Seamonster Choir	Gabor Varga	synth	2.8.0-beta	2026-12-04	2026-11-30	3	-	0	677991	54	new	MPL-2.0	cofab-apps/abyss-1	000011
+mtvave32	MTvave-32	dani the alien	synth	1.0.1	2026-11-30	2026-11-30	9	2	1	616710	47	new	MIT	dani-the-alien/MTvave-32	000000
+monodrone	Monodrone	Michael Monoeater	synth	1.5	2026-11-27	2026-11-30	257	139	6	616003	49	new	MPL-2.0	monoeater/FM-1_Monodrone	000010
+kubyzbreaker	KUBYZ BREAKER	fortunto2	drums	1.0.4	2026-12-01	2026-11-30	13	-	0	619411	315	new	MPL-2.0	fortunto2/kubyz-breaker	000000
+somewhereelse	Somewhere Else	MammothCheese	other	1.9	2026-11-30	2026-11-30	49	8	0	612219	23	new	GPL-3.0	MammothCheese/somewhereelse	000010
+medievalmonsterssounds	MEDIEVAL MONSTERS SOUNDS	saulofilho	groove	1.0.0	2026-11-30	2026-11-30	9	-	0	1042154	32	new	MPL-2.0	saulofilho/medieval-monsters-sounds	000110
+sebastian	SEBASTIAN	Bradbury Apartments Instruments	synth	0.4.5	2026-12-01	2026-11-30	51	14	0	616816	16	new	MIT	Choom-engineering/JFM-SEBASTIAN	000011
+fm1multiverse	FM-1 Multiverse	Matias Gay	synth	1.0.0	2026-12-01	2026-12-01	7	2	0	612231	8	new	GPL-3.0	matiasg-rgb/fm1-multiverse-combined	000010
+lumen	LUMEN	NOCTIS	synth	1.0.2	2026-12-01	2026-12-01	61	12	0	616003	24	new	MPL-2.0	tronciraffaele-ops/lumen-fm1	000110
+arpattack	ArpAttack	VM Sakai	synth	1.2.0	2026-12-04	2026-12-01	-	-	0	492084	20	any	GPL-3.0	TechRabble/ArpAttack	000000
+fm2000	FM-2000	Disorientator	synth	1.3.3	2026-12-14	2026-12-01	-	-	0	492084	24	any	-	Disorientator/fm2000	000000
+petal	PETAL	Christian Lunn	other	0.5.1	2026-12-11	2026-12-01	-	-	0	614938	20	new	GPL-3.0	killerboof/petal-fm1	000001
+shorelines	Shorelines	Alan Raw	synth	1.0.1	2026-12-02	2026-12-02	59	9	0	616816	10	new	GPL-3.0	MisterRaw/shorelines	000010
+fm1dark	FM1 Dark	cindulasai	synth	0.16.1	2026-12-11	2026-12-02	76	41	1	611828	239	new	GPL-3.0	cindulasai/fm1-dark	000011
+bodhifm1	BODHI FM-1	Amin Astaneh	synth	0.4.1	2026-12-07	2026-12-02	18	3	2	616816	9	new	GPL-3.0	aastaneh/bodhi	000001
+pulsar	PULSAR	Polaris Sound Lab	drums	1.8.2-pz3	2026-12-02	2026-12-02	54	25	0	613607	13	new	GPL-3.0	drophlex/pulsar-fm1	000110
+nullwavefm1	nullwave fm1	nullwave	groove	1.0.0	2026-12-01	2026-12-02	8	4	2	616231	39	new	MPL-2.0	nullwave-cc/fm1	000110
+orrery	orrery	Mikato	synth	1.0.1	2026-11-30	2026-12-02	-	-	1	610286	5	new	GPL-3.0	itsmikato/orrery	000010
+desertisland	Desert Island	Kyle Gillis	chords	1.0-beta2	2026-12-07	2026-12-02	-	-	0	659880	130	new	GPL-3.0	kgillis1992/desert-island	000011
+bonbloop	bon bloop	henribon	groove	1.0.1	2026-11-25	2026-12-02	2	2	0	610076	49	new	GPL-3.0	henribon/bonbloop	000100
+autojamfm1	AutoJam FM-1	nasonliu	groove	1.5.0	2026-11-29	2026-12-02	11	7	0	610286	8	new	GPL-3.0	nasonliu/AutoJam-FM1	000000
+cumbia	CUMBIA	Alan Daf	groove	1.0.5	2026-12-12	2026-12-02	76	40	1	610286	96	new	GPL-3.0	alandaf-lab/cumbia-fm1	000010
+chiptrack	CHIPTRACK	Sereja	tracker	1.0	2026-12-02	2026-12-02	-	-	1	439136	31	new	-	SerejaChip/CHIPTRACK	000010
+vintagemodule	Vintage Module	jazzfolderPARLA	synth	1.5	2026-12-03	2026-12-02	-	-	4	610549	29	new	GPL-3.0	jazzfolderPARLA/VintageS	000000
+infekt	InfeKt-FM1	J0KERPACK	synth	1.26.0	2026-12-06	2026-12-09	-	-	48	628795	48	new	GPL-3.0	j0kerpack/InfeKt-FM1	000110
+dream	DREAM	Seth Graves	synth	1.0.1	2026-11-25	2026-12-02	-	-	0	614938	17	new	MPL-2.0	sethgraves/fm1-dream	000010
+lowreyfmv11	Lowrey FM	dialAdrone	synth	1.3-beta	2026-12-07	2026-12-02	2	1	1	615646	90	new	GPL-3.0	dialAdrone/Lowrey-FM-v-1.0	000001
+jp8103fp	JP-8*10^3_FP	VZG	synth	3.2.1-hub	2026-12-01	2026-12-02	4	-	0	612381	20	new	GPL-3.0	vincenzzograpelli-cell/fm1-fingered-portamento	000110
+glyphboxfm1pocket	GlyphBox: FM-1 Pocket	NoxBright	tracker	0.3	2026-12-03	2026-12-02	-	-	1	616816	228	new	MIT	NoxBright/GlyphBox-FM-1-Pocket	000001
+zxfm	ZX/FM	hitosu	other	1.0	2026-12-02	2026-12-02	2	2	0	613131	5	new	GPL-3.0	hitosu/zxfm	000010
+dubplate	DUBPLATE	KyleWerle	groove	0.9.3	2026-12-09	2026-12-03	127	65	6	610924	10	new	GPL-3.0	KyleWerle/DUBPLATE	000111
+altr	ALTR	Trenton Durham	synth	0.1	2026-12-02	2026-12-03	4	-	1	612276	4	new	GPL-3.0	tdurham442/altr	000001
+ogsynth	OG Synth	Mike Johnson Beats	synth	3.1.1	2026-12-14	2026-12-03	-	-	11	693780	15	new	MPL-2.0	mikejohnsonbeats/OG-Synth-source	000010
+lofm1	LoFM-1	Stephen Cummins	other	0.4.0	2026-12-09	2026-12-03	25	10	1	616816	55	new	GPL-3.0	stephencummins/fm1-lofm	000011
+klpdarkvave	KLP Darkvave	Kai Laigo Productions	groove	0.15	2026-12-11	2026-12-03	14	-	0	616567	14	new	MPL-2.0	Kaikani/klp-darkvave	000011
+ison	Ison	Akashic Trance Machines	synth	1.2	2026-12-07	2026-12-03	6	-	0	616816	38	new	MPL-2.0	Akashic-Trance-Machines/Ison	000010
+oplbendtracker	OPLBend Tracker	Audren	tracker	0.4.1	2026-11-15	2026-12-04	-	-	2	610082	6	new	GPL-3.0	AudrenThibault/OPLBend-Tracker	000001
+barkep	Bark EP	Aaron Reichow	synth	20261206.0	2026-12-07	2026-12-04	29	12	3	612233	234	new	GPL-3.0	areichow/bark-ep	000000
+tono	Tono	Pietro Bolcato	synth	0.98-opt	2026-12-06	2026-12-04	7	-	23	610113	448	new	GPL-3.0	pietrobolcato/tono	000011
+wavegraphfm1	WaveGraph FM1	DJ Cryptologist	groove	0.2.0	2026-12-13	2026-12-04	4	4	6	915583	388	new	Apache-2.0 OR MIT	fm1-rust/wavegraph	000011
+vavehero	VaveHero	joakimskurk	other	0.5	2026-11-27	2026-12-04	27	14	0	612302	23	new	GPL-3.0	joakimskurk/fm1vavehero	000011
+roosterbb1	Rooster BB-1	Basar Under	drums	1.0	2026-12-04	2026-12-04	9	4	1	612262	4	new	GPL-3.0	basarunder/rooster-bb1-fm1	000000
+stardistroyer	Star Distroyer	joakimskurk	synth	0.5.3-beta	2026-12-06	2026-12-04	-	-	1	612264	64	new	GPL-3.0	joakimskurk/fm1stardistroyer	000011
+fiendbox	FiendBOX	bemily	groove	0.9	2026-12-12	2026-12-04	27	17	5	610187	44	new	GPL-3.0	emilystgeist/fiendbox	000111
+hv30390saciddreambox	HV-303 90s Acid Dream Box	Hanz Volt	synth	2.2.14-3030	2026-12-14	2026-12-04	110	51	0	610139	35	new	GPL-3.0	HanzVolt/HV-303	000000
+r10groove	r10.groove	r10makesbeats	groove	0.5.0	2026-12-07	2026-12-05	35	13	5	772455	124	new	GPL-3.0	r10makesbeats/r10.groove	000001
+optimist	Optimist	w0ts	groove	0.6	2026-12-10	2026-12-05	-	-	44	858352	192	new	GPL-3.0	w0ts/optimist	000001
+jamesos	JamesOS	Aaron Grando	groove	1.0.1	2026-12-08	2026-12-05	-	-	19	610201	21	new	GPL-3.0	aarongrando/jamesos	000100
+emeraldym	Emerald YM	Caspius Labs	synth	1.0.12	2026-11-04	2026-12-05	-	-	2	609677	0	old	GPL-3.0	caspiuslabs/emerald-ym	000000
+fmlab	FM Lab	Jake Smith	synth	1.4.0	2026-11-15	2026-12-05	-	-	33	610999	2	new	GPL-3.0	jsmith13/fm_lab	000010
+modular1	Modular-1	WiggisModular	synth	1.0.3	2026-10-14	2026-12-05	-	-	4	610086	0	old	GPL-3.0	wiggismodular/modular-1	000010
+klpmusicbank	KLP Music Bank	Kai Laigo Productions	groove	1.2.1	2026-12-05	2026-12-05	5	-	0	616567	22	new	MPL-2.0	Kaikani/klp-music-bank	000010
+playloopfm	PlayLoop FM	Perplex On	drums	2.5.1	2026-12-14	2026-12-05	212	126	8	610286	218	new	GPL-3.0	PerplexOn/playloop-fm	000000
+crescent	Crescent	Dr. Saff	synth	1.1.0	2026-12-11	2026-12-05	66	34	2	616093	342	new	MPL-2.0	dr-saff/crescent	000010
+tomba1	TOMBA-1	pourover	synth	1.3.3	2026-12-11	2026-12-06	7	-	0	616003	14	new	MPL-2.0	pour-over/tomba-fm1	000010
+davidschoirs	David's choirs	Alan Sapede	synth	0.1.0	2026-12-05	2026-12-06	34	23	0	616816	6	new	MIT	crystalin/fm1choirs	000001
+bigscreensfx	BIG SCREEN SFX	Patrick Kellogg	other	1.0.0	2026-12-03	2026-12-06	13	8	0	616816	3	new	MIT	pfkellogg/fm1-sfx	000000
+perilcrosser	PERILCROSSER	PerilCrosser	other	1.1.0	2026-12-10	2026-12-06	-	-	1	611496	1	new	MPL-2.0	PerilCrosser/perilcrosser-fm1	000010
+roboseq	RoboSeq	joakimskurk	groove	0.1.2	2026-12-06	2026-12-06	-	-	0	612263	30	new	GPL-3.0	joakimskurk/fm1roboseq	000011
+composer	COMPOSER	cindulasai	groove	2.0.3	2026-12-12	2026-12-06	15	10	0	612228	680	new	GPL-3.0	cindulasai/fm1-composer	000010
+rickwright	Rick Wright	Arctecto	synth	0.16	2026-12-09	2026-12-06	91	56	1	612279	59	new	GPL-3.0	rodrigoalbanovfx/rick-wright	000011
+twirl	Twirl	euskali	tracker	0.1	2026-12-06	2026-12-06	-	-	0	612276	78	new	GPL-3.0	euskali/FM1-TWIRL	000001
+doublerainbow	Double Rainbow	JoshBartlettBand	synth	1.1	2026-12-04	2026-12-07	8	8	2	568914	14	new	GPL-3.0	joshbartlettband-web/Double-Rainbow	000110
+comeandplay	Come and Play	FranP	drums	2.6	2026-12-07	2026-12-07	15	10	2	612263	27	new	GPL-3.0	FranPeeeee/come-and-play-fm1	000000
+starfish	Starfish	Grandsummoner	synth	-	2026-11-17	2026-12-07	8	3	0	616816	158	new	MPL-2.0	Grandsummoner/starfish	000010
+jekyllhyde	Jekyll/Hyde	Skylark Sound Design	synth	1.0.1	2026-12-06	2026-12-07	19	8	1	492084	10	any	-	Wonderboy100/jekyll-hyde	000010
+gm1	GM-1	Laurent Massy	synth	0.6.1	2026-12-07	2026-12-07	19	16	1	898836	9	new	GPL-3.0	Bat51/gm-1	000011
+bigscreenclassical	BIG SCREEN CLASSICAL	Patrick Kellogg	synth	1.2.1	2026-12-14	2026-12-07	10	6	0	616584	20	new	MIT	pfkellogg/fm1-classical	000000
+bigscreenbirdsoftheworld	BIG SCREEN BIRDS OF THE WORLD	Patrick Kellogg	other	1.0.0	2026-12-06	2026-12-07	37	17	0	616584	4	new	-	pfkellogg/fm1-birds	000010
+coldcase	COLD CASE	saulofilho	groove	1.0	2026-12-05	2026-12-07	47	34	0	610092	85	new	GPL-3.0	saulofilho/cold-case-fm1	000110
+evenkeelfm1	Evenkeel FM1	Evenkeel	synth	0.9.18	2026-12-11	2026-12-08	3	3	0	611495	25	new	AGPL-3.0	BestChickCorea/evenkeel-fm1	000011
+soundplant	SoundPlant	daemon-summoner	groove	2.2.0	2026-12-13	2026-12-08	31	26	2	792852	51	new	MPL-2.0	daemon-summoner/fm1-soundplant	000110
+affine	AFFINE	Sequencist	drums	0.3	2026-11-17	2026-12-08	36	31	3	614938	84	new	MPL-2.0	InigoHernandez/affine	000011
+bbbob	BB-BOB	Big Beat Studio	groove	51	2026-12-03	2026-12-08	17	17	0	1056677	50	new	GPL-3.0	TexasRADIO/bb-bob-firmware	000010
+organvave	OrganVave	Ruppert	synth	1.1.0	2026-12-08	2026-12-08	18	10	9	610223	158	new	GPL-3.0	ruppert/organvave	000110
+vibemachinebeatedition	VIBEMACHINE BEAT EDITION	Naik	drums	1.5.5	2026-12-08	2026-12-08	6	4	0	492084	9	any	-	nykshox-dot/vibemachine-beat-edition	000000
+vibemachinewaveedition	VIBEMACHINE WAVE EDITION	Naik	synth	1.4.4	2026-12-08	2026-12-08	4	4	0	492084	8	any	-	nykshox-dot/vibemachine-wave-edition	000000
+minolab	MINO-LAB	Chewie	synth	0.3	2026-12-08	2026-12-08	17	17	0	611118	7	new	GPL-3.0	salamattder/mino-lab	000001
+wt2	WT-2	That Sounds Hot	synth	40	2026-12-08	2026-12-08	-	-	0	609680	112	new	GPL-3.0	DedrichVonDorn/WT-2	000100
+anemoa	Anemoia	HijolGit	groove	2.4	2026-12-14	2026-12-08	4	4	2	612263	87	new	GPL-3.0	HijolGit/Anemoia	000010
+drne	DRONE	PHRAGMENTS	synth	1.1	2026-12-08	2026-12-08	49	49	0	612262	48	new	GPL-3.0	MatejGyarfas/drone-fm1	000010
+beatboxed	BeatBoxed	Lunar Eclipse Forge	other	2.1	2026-12-12	2026-12-08	33	33	0	616831	108	new	GPL-3.0	MadMooneyham/BeatBoxed	000010
+sillon	Sillon	GT RedLink	synth	2.1.0	2026-12-14	2026-12-09	28	28	0	609781	122	new	GPL-3.0	gtredlink/sillon	000010
+redoutable	Redoutable	GT RedLink	groove	0.4.2	2026-12-09	2026-12-09	-	-	0	609781	45	new	GPL-3.0	gtredlink/redoutable	000011
+qc33	QC-33	QuadraCollision	groove	1-v0.1.5	2026-12-12	2026-12-09	-	-	1	616816	23	new	MPL-2.0	quadracollision/qc33	000000
+xchord	Xchord	XRCST	chords	0.4.4	2026-12-08	2026-12-09	3	3	0	609666	7	old	GPL-3.0	xrcstrecords/fm1-xchord	000011
+kalk	KALK	ShadyBaklawa	groove	0.8.1	2026-12-09	2026-12-09	32	32	0	612218	29	new	GPL-3.0	ShadyBaklawa/kalk-fm1	000001
+balsasgroovebox	Balsas Groovebox	jordanaftermidnight	groove	0.10.0	2026-12-09	2026-12-09	4	4	0	611496	317	new	-	jordanaftermidnight/balsas-groovebox	000001
+amperbeats	AmperBeats	Ambrosius Amper	groove	1.0.1	2026-12-09	2026-12-09	13	13	1	616816	10	new	MPL-2.0	Zedehzedeh/AmperBeats	000100
+fmpc3000	FMPC3000	Jazzy Rhythmer	groove	0.1.1	2026-12-10	2026-12-10	26	26	3	609649	144	new	GPL-3.0	jazzyrhythmer/fmpc3000	000111
+fingerpaint	FINGERPAINT	Evan	synth	1.4	2026-12-13	2026-12-10	-	-	0	616895	6	new	MIT	ewlusky/fingerpaint-fm1	000000
+chimes	Chimes	Trust This Mechanism	synth	1.4.12-rc.1	2026-12-10	2026-12-10	26	26	0	609657	7	new	GPL-3.0	adamcharleswilsonmusic-code/chimes	000001
+randomsleight	RANDOM-SLEIGHT	Chewie	synth	0.2	2026-12-10	2026-12-10	14	14	0	611118	6	new	GPL-3.0	salamattder/random-sleight	000001
+switchblade20	SwitchBlade 2.0	Ollie Nicklin	groove	2.0	2026-12-09	2026-12-10	27	27	12	610260	64	new	GPL-3.0	OllieNicklinUK/switchblade	000010
+bap1	BAP-1	s1nka	groove	1.0.15	2026-12-09	2026-12-10	13	13	1	614938	56	new	GPL-3.0	Sinka48/BAP-1	000010
+pitoresq	ToresQ	Timo. M	drums	0.1.2	2026-12-11	2026-12-10	-	-	1	616059	12	new	-	timomacquis/piToresQ-FM1-Public	000001
+geomeusic	GEOMEUSIC	jdr377	synth	1.1	2026-12-13	2026-12-10	1	1	0	610090	76	new	GPL-3.0	jdr377/geomeusic	000110
+wirfahrn	Wirfahrn	alb:bis	synth	1.0.2	2026-12-10	2026-12-10	42	42	0	609851	91	new	GPL-3.0	alb-bis/Wirfahrn	000000
+radiotodrone	Radio To Drone	Matias Brunacci	other	1.0.0	2026-12-09	2026-12-10	72	72	1	653257	17	new	MPL-2.0	MatiasBrunacci/radio-to-drone	000010
+sonofperk	Son of Perk	ShadyBaklawa	groove	0.9	2026-12-10	2026-12-10	15	15	1	612229	35	new	GPL-3.0	ShadyBaklawa/son-of-perk	000001
+bloom	BLOOM	Alex Trzyna	synth	0.7	2026-12-12	2026-12-10	35	35	2	616895	68	new	MPL-2.0	alextrzyna/fm1-bloom	000011
+poly5	POLY5	B. Danos	synth	1.4	2026-12-11	2026-12-11	16	16	1	612322	52	new	GPL-3.0	questron5000/poly5	000010
+deviant	DEVIANT	Amin Astaneh	synth	0.6	2026-12-14	2026-12-11	-	-	0	616895	24	new	GPL-3.0	aastaneh/deviant	000001
+helios	Helios	Filipp D.	synth	1.1	2026-12-14	2026-12-11	6	6	0	612291	65	new	GPL-3.0	starmojo/Helios	000010
+estela	ESTELA	Carlos Lopez-Paez (based on AMB-1 by Charles Vestal)	synth	1.1.1	2026-12-11	2026-12-11	27	27	0	616816	129	new	MPL-2.0	carloslpf/estela	000010
+fractalscope	FractalScope	bitmat1	synth	3.1	2026-12-11	2026-12-11	5	5	2	616816	67	new	MPL-2.0	bitmat1/FractalScope	000000
+chordcompanion	ChordCompanion	Radio 32	chords	0.5.3	2026-12-11	2026-12-11	-	-	0	616816	17	new	MPL-2.0	Radio32/ChordCompanion	000001
+skrewellfm1	Skrewell-FM1	GoM (T-Brothers)	groove	1.8.5	2026-12-13	2026-12-12	27	27	1	612280	10	new	GPL-3.0	GomSamurai/skrewell-fm1	000010
+subtract101	Subtract 101	BestChickCorea	synth	0.1-beta7	2026-12-12	2026-12-12	-	-	1	616895	76	new	MPL-2.0	BestChickCorea/subtract-101	000011
+fmloop	FMLOOP	Evan	groove	2.2.1	2026-12-14	2026-12-12	6	6	0	616895	9	new	MIT	ewlusky/fmloop-fm1	000000
+verbalizer	Verbalizer	Dan Ray	synth	1.4.0	2026-12-14	2026-12-12	7	7	0	475700	13	any	-	antfriend/fm1-verbalizer	000000
+gabare	Gabare	jpa67, on KAWA by Omnipotard	tracker	0.15	2026-12-09	2026-12-12	4	4	1	614799	22	new	GPL-3.0	jpa67/Gabare	000011
+walkstation	Walkstation	Diego Olivas	groove	1.01	2026-12-09	2026-12-12	13	13	0	682516	54	new	GPL-3.0	diegoolivas27/walkstation	000000
+soedokuorbittribe	SOEDOKU  ORBIT  TRIBE	SOEDOKU	groove	0.25.1-experimental	2026-12-06	2026-12-12	5	5	0	610109	5	new	GPL-3.0	soedoku1312/soedoku-fm1-public	000001
+harmodin	Harmodin	Rod001	chords	0.38.1	2026-12-02	2026-12-12	-	-	0	610132	11	new	GPL-3.0	rod001-cmd/Harmodin	000011
+driftstate	DRIFT STATE	Signal State Studio	synth	1.0.0-rc50	2026-12-09	2026-12-12	15	15	0	610131	5	new	GPL-3.0	signalstate-studio/drift-state-public	000011
+pikovibe	PIKOVIBE	Evan	drums	4.2.1	2026-12-14	2026-12-12	11	11	0	915921	9	new	MIT	ewlusky/pikovibe-fm1	000000
+lezvie	Lezvie	M_Bougrimoff	groove	0.21	2026-12-06	2026-12-12	-	-	0	620965	7	new	GPL-3.0	MaxMaximoff/lezvie	000001
+jazzy	JAZZY	Jazzy Rhythmer	groove	0.1.0-beta.2	2026-12-09	2026-12-12	9	9	11	909956	40	new	GPL-3.0	jazzyrhythmer/jazzy	000011
+dwgs8000	DWGS-8000	Conte Audio Lab	synth	1.0.1	2026-12-12	2026-12-12	19	19	10	616895	30	new	GPL-3.0	fredconte-code/dwgs-8000	000100
+senpaiplayer	SENPAI PLAYER	kosshii01	other	1.1.4	2026-12-12	2026-12-12	3	3	0	610131	57	new	GPL-3.0	kosshii01/senpai-player	000100
+schmasound1	Schema Sound-1	domj (Dominik Jancik)	synth	0.13.2	2026-12-13	2026-12-13	3	3	0	616895	14	new	MIT	domjancik/schema-fm1	000111
+vcsfm1	VCS-FM1	DanielB	synth	1.1.0	2026-12-14	2026-12-13	40	40	2	615646	7	new	MIT	DanielB2810/VCS-FM1	000000
+phosphorfm	Phosphor FM	Perplex On	other	1.1.0	2026-12-14	2026-12-13	10	10	1	610286	38	new	GPL-3.0	PerplexOn/phosphor-fm	000000
+fmmo	FMM-O)))	Tower0fSilence	synth	0.1.8	2026-12-10	2026-12-13	8	8	0	616231	139	new	MPL-2.0	Tower0fSilence/FMM-O-	000011
+walzwerk	Walzwerk	hacha	groove	1.0	2026-12-13	2026-12-13	18	18	1	616003	238	new	GPL-3.0	hacha/walzwerk	000010
+driftland	DRIFTLAND	PonkFM	chords	0.2	2026-12-13	2026-12-13	14	14	0	612263	13	new	GPL-3.0	PonkFM/driftland	000001
+sum1	SUM-1	Hadrien Jouet	other	0.8.11	2026-12-14	2026-12-13	2	2	0	616708	69	new	MPL-2.0	grownseed/sum-1	000001
+idmachinepulse	IDMachine PULSE	Mike Podolak	groove	0.37.2	2026-12-13	2026-12-13	13	13	1	616816	162	new	-	mikepodolak/IDMachine	000011
+playroom	Playroom	Brian Greenbaum	synth	1.0.0	2026-12-14	2026-12-14	1	1	1	616816	40	new	MIT	BrianGreenbaum/fm-1-playroom	000010
+67	67 (6 Snowflake 7)	sfrey	synth	0.2-beta	2026-12-13	2026-12-14	-	-	0	612239	47	new	GPL-3.0	sfrey/6snowflake7	000011
+floor	FLOOR	Alex Trzyna	synth	0.1	2026-12-14	2026-12-14	1	1	0	616895	5	new	MPL-2.0	alextrzyna/fm1-floor	000011
+anthem	ANTHEM	Alex Trzyna	synth	0.1	2026-12-14	2026-12-14	6	6	0	616895	5	new	MPL-2.0	alextrzyna/fm1-anthem	000011
+nimb101	NIMB-101	Tower0fSilence	synth	0.1.3	2026-12-14	2026-12-14	1	1	0	616231	20	new	MPL-2.0	Tower0fSilence/NIMB-101	000011
+seq1	SEQ-1	Paolo Quaranta	groove	0.2.1	2026-12-14	2026-12-14	4	4	0	492084	12	any	-	PaoloQuaranta/SEQ-1	000011
+aspenbreeze	Aspen Breeze	Kieran Walsh	synth	0.9.10	2026-12-14	2026-12-15	-	-	0	616816	-	new	MPL-2.0	SalteeDog/mvave-fm1-garden	000011

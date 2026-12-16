@@ -1,0 +1,26 @@
+CARTRACK  /  v0.14.0  /  PUBLIC ALPHA
+TrimUI Brick Pro running KNULLI Scarab
+
+1. Quit CartRack and back up saves/cartrack if upgrading.
+2. Copy CartRack.sh and the entire cartrack folder from ports to roms/ports.
+   Merge when updating. Keep the saves folder.
+3. Refresh the game list or reboot. Launch Ports > CartRack.
+   Check for v0.14.0 beside the logo.
+
+Mac users can run sh Update-CartRack.command in Terminal from this folder
+and select the mounted roms/ports folder instead.
+
+Explore Discover with no synth connected. A opens, B goes back, Up changes
+focus, Left and Right browse. Downloading a package does not install it.
+
+READ BEFORE WRITING
+An install or restore can erase saved music or prevent the FM-1 from booting.
+Keep a verified backup off the handheld. Normal boot is experimental, has
+only been simulated and does NOT back up the synth. X at the route screen
+opens M-Bootloader options. Use M-Bootloader 2.4 MIDI MODE for sessions.
+Right then X at review authorizes a write. Keep power and USB connected.
+
+Read docs/GUIDE.md for the full guide and source/HARDWARE.md for test status.
+See CONTRIBUTING.md before posting reports and NOTICE.md for credits.
+Firmware list: The Firmware Hub - https://thefirmwarehub.com (CC BY 4.0).
+Filtered FM-1 metadata. No synth firmware included.
