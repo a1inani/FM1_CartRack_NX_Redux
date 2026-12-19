@@ -19,7 +19,7 @@ for f in catalog.tsv manifest.tsv start.bmp shelf.bmp font.ttf FONT-LICENSE.txt 
   cp "ports/cartrack/$f" "$knulli/ports/cartrack/"
   cp "ports/cartrack/$f" "$pak/"
 done
-cp nx-redux/launch.sh "$pak/"
+cp nx-redux/launch.sh nx-redux/cacert.pem "$pak/"
 chmod +x "$pak/launch.sh" "$pak/cartrack-arm64"
 cp Update-CartRack.command NOTICE.md CHANGELOG.md CONTRIBUTING.md "$knulli/"
 cp nx-redux/INSTALL.txt CHANGELOG.md NOTICE.md CONTRIBUTING.md "$nxredux/"

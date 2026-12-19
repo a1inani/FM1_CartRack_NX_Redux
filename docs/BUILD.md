@@ -14,6 +14,8 @@ The first script runs SDL with the dummy video driver, generates temporary scree
 
 The second script stages an explicit list of files and emits KNULLI and NX Redux `tg5040` ZIPs with SHA-256 companions in dist. NX Redux uses the NextUI-compatible Pak layout. The KNULLI archive includes an internal checksum manifest for its updater. Always build before packaging. Never create a release by zipping a live port.
 
+The NX Redux Pak includes `nx-redux/cacert.pem` for TLS verification. It is an unmodified Mozilla root bundle from certifi; see NOTICE.md for its source and license. Update it periodically using a verified upstream revision.
+
 ## Source map
 
 - main.c includes the application headers. pages.h and ui.h handle navigation and rendering. See [page registration](../source/PAGES.md).

@@ -13,6 +13,12 @@ esac
 mkdir -p "$USERDATA_PATH" "$LOGS_PATH"
 exec > "$LOGS_PATH/CartRack.txt" 2>&1
 uname -smr
+if [ ! -s "$PAK_DIR/cacert.pem" ]; then
+    echo "Missing or empty CA bundle: $PAK_DIR/cacert.pem"
+    exit 1
+fi
+SSL_CERT_FILE="$PAK_DIR/cacert.pem"
+export SSL_CERT_FILE
 CARTRACK_ASSETS=$PAK_DIR
 export CARTRACK_ASSETS
 parent=$USERDATA_PATH
