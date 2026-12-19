@@ -7,6 +7,7 @@ CartRack is an independent application. No project-wide open-source license has 
 - Sean Barrett and contributors, stb_truetype 1.28. The full dual-license notice is at the end of source/stb.h and reproduced below.
 - Brad Conte, [crypto-algorithms](https://github.com/B-Con/crypto-algorithms), public-domain SHA-256 implementation with an unsigned shift adjustment.
 - Runtime libraries SDL2 and libcurl are provided by the system.
+- NX Redux CA bundle: Mozilla's public root certificates, distributed by [certifi](https://github.com/certifi/python-certifi) at commit `bf6a4859116b0cba96673893e394298bbe529b1f`, under the [Mozilla Public License 2.0](https://mozilla.org/MPL/2.0/). The unmodified bundle is `nx-redux/cacert.pem` in the source and `Tools/tg5040/CartRack.pak/cacert.pem` in the NX Redux archive; update it periodically from certifi to incorporate CA changes.
 
 Protocol references include the [M-Bootloader specification](https://github.com/jvitkauskas/m-bootloader/blob/main/docs/SPEC.md) and [Felucca BSP installer](https://github.com/hugelton/felucca-bsp/blob/main/tools/fm1_install.py). Thanks to [FM1 Buddy](https://github.com/konsumer/fm1buddy) and [FM1 Flip](https://github.com/chrisdiana/fm1-flip) for inspiration.
 

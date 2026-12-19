@@ -6,7 +6,7 @@
 2. Extract the archive at the root of the NX Redux SD card. It creates `Tools/tg5040/CartRack.pak`. This Pak uses NX Redux's NextUI-compatible `tg5040` platform layout, which includes TrimUI Brick Pro.
 3. Safely eject the card, start NX Redux and open **Tools → CartRack**.
 
-CartRack stores its persistent data in NX Redux's `$USERDATA_PATH/cartrack` and its launcher log in `$LOGS_PATH/CartRack.txt`. Back up that data folder before updating. This is a standalone Pak: NX Redux resume and in-game menu integration are not provided. The Pak is packaged for `tg5040`, but has not yet been verified on physical NX Redux hardware.
+CartRack stores its persistent data in NX Redux's `$USERDATA_PATH/cartrack` and its launcher log in `$LOGS_PATH/CartRack.txt`. Back up that data folder before updating. Keep `cacert.pem` inside the Pak; it provides trusted roots for HTTPS downloads. This is a standalone Pak: NX Redux resume and in-game menu integration are not provided.
 
 ## Install on KNULLI
 
@@ -73,6 +73,7 @@ Use **M-Bootloader 2.4 MIDI MODE** for both operations. Save on the synth before
 | --- | --- |
 | Missing port or wrong version | Check for nested ports folders, refresh the game list and check the version on screen. |
 | Download fails | Verify date, time, Wi-Fi and GitHub availability. Wi-Fi status only indicates a network link. A release asset may have moved. |
+| Check clock / TLS certificates | On NX Redux, connect to Wi-Fi and use **Settings → System → Set time and date automatically**, then retry. If it still fails, check the device date and time and that `cacert.pem` is in `Tools/tg5040/CartRack.pak`. |
 | No FM-1 | Check host port, power, data cable and whether the selected operation needs MIDI MODE. Device labels are manual. |
 | Interrupted write or stuck updater | Keep power connected. Record the exact screen and stage. Do not repeatedly retry or switch transports. Consult the relevant firmware's recovery guidance. External recovery may be necessary. |
 
