@@ -3,6 +3,7 @@
 | Setup | Observations |
 | --- | --- |
 | TrimUI Brick Pro, KNULLI Scarab, USB-C host | Shelf, buttons, favorites, downloads, MIDI discovery, backup, install and restore exercised across development builds. Exact OS revision and cable model were not recorded. |
+| TrimUI Brick Pro, NX Redux `tg5040` | Pak package targets this NextUI-compatible platform. No physical-device test has been recorded. |
 | Original orange FM-1, M-Bootloader 2.4 | InfeKt displayed 1.19.8. Two reads matched and a later independent 1 MiB dump matched the CartRack image by SHA-256. |
 | Black FM-1, M-Bootloader 2.4 | LOOM-8 initially running. An early installer stopped. A later transfer of Felucca completed and the synth rebooted and played. The tester reported an exact comparison and a successful session restore after saving edits. |
 | White FM-1 | ChoralRoot running, ID FM-1_920. Bootloader status unconfirmed. No normal-boot write verified. |

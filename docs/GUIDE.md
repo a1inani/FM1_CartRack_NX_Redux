@@ -1,5 +1,13 @@
 # CartRack field guide
 
+## Install on NX Redux
+
+1. Download **CartRack-0.14.0-NX-Redux-tg5040.zip** from this repository's **Releases** tab.
+2. Extract the archive at the root of the NX Redux SD card. It creates `Tools/tg5040/CartRack.pak`. This Pak uses NX Redux's NextUI-compatible `tg5040` platform layout, which includes TrimUI Brick Pro.
+3. Safely eject the card, start NX Redux and open **Tools → CartRack**.
+
+CartRack stores its persistent data in NX Redux's `$USERDATA_PATH/cartrack` and its launcher log in `$LOGS_PATH/CartRack.txt`. Back up that data folder before updating. This is a standalone Pak: NX Redux resume and in-game menu integration are not provided. The Pak is packaged for `tg5040`, but has not yet been verified on physical NX Redux hardware.
+
 ## Install on KNULLI
 
 1. Download and extract **CartRack-0.14.0-Knulli-arm64.zip**. The target is the TrimUI Brick Pro on KNULLI Scarab. Quit any running copy of CartRack.

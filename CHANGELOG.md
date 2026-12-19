@@ -1,6 +1,6 @@
 # CartRack v0.14.0 · First public alpha
 
-For TrimUI Brick Pro running KNULLI Scarab. Download **CartRack-0.14.0-Knulli-arm64.zip**, extract it and merge the contents of ports into roms/ports. Launch CartRack from Ports. The source archives require a build.
+For TrimUI Brick Pro running KNULLI Scarab, download **CartRack-0.14.0-Knulli-arm64.zip**, extract it and merge the contents of ports into roms/ports. Launch CartRack from Ports. **CartRack-0.14.0-NX-Redux-tg5040.zip** adds a standalone NX Redux Pak for the NextUI-compatible `tg5040` platform, including Brick Pro; it has not yet been verified on physical NX Redux hardware. The source archives require a build.
 
 ## Try it
 

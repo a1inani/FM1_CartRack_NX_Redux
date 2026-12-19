@@ -12,7 +12,7 @@ sh scripts/package.sh
 
 The first script runs SDL with the dummy video driver, generates temporary screens and synthetic saves, builds ports/cartrack/cartrack-arm64, then tests port selection, inspection, logical package conversion, install, restore and reinstall. No physical instrument is required. Keep the printed temporary directory local. Tests use the bundled 485-entry fixture.
 
-The second script stages an explicit list of files, emits the handheld ZIP and its SHA-256 companion in dist, and includes an internal checksum manifest for the updater. Always build before packaging. Never create a release by zipping a live port.
+The second script stages an explicit list of files and emits KNULLI and NX Redux `tg5040` ZIPs with SHA-256 companions in dist. NX Redux uses the NextUI-compatible Pak layout. The KNULLI archive includes an internal checksum manifest for its updater. Always build before packaging. Never create a release by zipping a live port.
 
 ## Source map
 

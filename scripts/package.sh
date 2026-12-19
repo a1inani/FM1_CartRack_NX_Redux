@@ -9,28 +9,37 @@ test -f ports/cartrack/cartrack-arm64
 strings ports/cartrack/cartrack-arm64 | grep -Fxq "v$v"
 stage=$(mktemp -d)
 trap 'rm -rf "$stage"' EXIT
-mkdir -p "$stage/ports/cartrack" "$stage/docs/images" dist
-cp ports/CartRack.sh "$stage/ports/"
+knulli="$stage/knulli"
+nxredux="$stage/nx-redux"
+pak="$nxredux/Tools/tg5040/CartRack.pak"
+mkdir -p "$knulli/ports/cartrack" "$knulli/docs/images" "$pak" dist
+cp ports/CartRack.sh "$knulli/ports/"
 for f in catalog.tsv manifest.tsv start.bmp shelf.bmp font.ttf FONT-LICENSE.txt cartrack-arm64; do
-  cp "ports/cartrack/$f" "$stage/ports/cartrack/"
+  cp "ports/cartrack/$f" "$knulli/ports/cartrack/"
+  cp "ports/cartrack/$f" "$pak/"
 done
-cp Update-CartRack.command NOTICE.md CHANGELOG.md CONTRIBUTING.md "$stage/"
-cp docs/GUIDE.md "$stage/docs/"
-cp docs/images/install.png "$stage/docs/images/"
-mkdir "$stage/source"
-cp source/HARDWARE.md "$stage/source/"
-cp docs/START.txt "$stage/START-HERE.txt"
-(cd "$stage/ports" && shasum -a 256 cartrack/* CartRack.sh > ../SHA256SUMS)
-python3 - "$stage" "$v" <<'PY'
+cp nx-redux/launch.sh "$pak/"
+chmod +x "$pak/launch.sh" "$pak/cartrack-arm64"
+cp Update-CartRack.command NOTICE.md CHANGELOG.md CONTRIBUTING.md "$knulli/"
+cp docs/GUIDE.md "$knulli/docs/"
+cp docs/images/install.png "$knulli/docs/images/"
+mkdir "$knulli/source"
+cp source/HARDWARE.md "$knulli/source/"
+cp docs/START.txt "$knulli/START-HERE.txt"
+(cd "$knulli/ports" && shasum -a 256 cartrack/* CartRack.sh > ../SHA256SUMS)
+python3 - "$knulli" "$nxredux" "$v" <<'PY'
 from pathlib import Path
 from zipfile import ZipFile, ZIP_DEFLATED
 import sys, hashlib
-base=Path(sys.argv[1])
-dest=Path('dist')/f'CartRack-{sys.argv[2]}-Knulli-arm64.zip'
-with ZipFile(dest,'w',ZIP_DEFLATED) as z:
-    for f in sorted(base.rglob('*')):
-        if f.is_file():
-            z.write(f,f.relative_to(base))
-dest.with_suffix('.zip.sha256').write_text(hashlib.sha256(dest.read_bytes()).hexdigest()+'  '+dest.name+'\n')
-print(dest)
+version=sys.argv[3]
+for platform, base in (('Knulli-arm64', Path(sys.argv[1])),
+                       ('NX-Redux-tg5040', Path(sys.argv[2]))):
+    dest=Path('dist')/f'CartRack-{version}-{platform}.zip'
+    with ZipFile(dest,'w',ZIP_DEFLATED) as z:
+        for f in sorted(base.rglob('*')):
+            if f.is_file():
+                z.write(f,f.relative_to(base))
+    dest.with_suffix('.zip.sha256').write_text(
+        hashlib.sha256(dest.read_bytes()).hexdigest()+'  '+dest.name+'\n')
+    print(dest)
 PY
