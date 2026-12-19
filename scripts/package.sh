@@ -21,6 +21,7 @@ done
 cp nx-redux/launch.sh "$pak/"
 chmod +x "$pak/launch.sh" "$pak/cartrack-arm64"
 cp Update-CartRack.command NOTICE.md CHANGELOG.md CONTRIBUTING.md "$knulli/"
+cp nx-redux/INSTALL.txt CHANGELOG.md NOTICE.md "$nxredux/"
 cp docs/GUIDE.md "$knulli/docs/"
 cp docs/images/install.png "$knulli/docs/images/"
 mkdir "$knulli/source"

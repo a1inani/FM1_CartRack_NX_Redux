@@ -1,5 +1,10 @@
 CARTRACK  /  v0.14.0  /  PUBLIC ALPHA
 TrimUI Brick Pro running KNULLI Scarab
+NX Redux tg5040 package:
+Extract the NX-Redux ZIP at the root of the SD card. It creates
+Tools/tg5040/CartRack.pak. Reboot NX Redux, open Tools and launch CartRack.
+Data: $USERDATA_PATH/cartrack
+Log: $LOGS_PATH/CartRack.txt
 
 1. Quit CartRack and back up saves/cartrack if upgrading.
 2. Copy CartRack.sh and the entire cartrack folder from ports to roms/ports.
