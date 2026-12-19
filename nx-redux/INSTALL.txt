@@ -1,0 +1,32 @@
+CARTRACK  /  v0.14.0  /  NX REDUX
+
+NX REDUX INSTALL
+
+1. Safely eject the SD card if it is mounted. Extract this archive at the
+   root of the SD card.
+2. Confirm this path exists:
+   Tools/tg5040/CartRack.pak/launch.sh
+3. Remount the SD card and reboot NX Redux.
+4. Open Tools and launch CartRack. Check for v0.14.0 beside the logo.
+
+Persistent data is stored by NX Redux at:
+$USERDATA_PATH/cartrack
+
+Launcher output is written by NX Redux at:
+$LOGS_PATH/CartRack.txt
+
+Back up $USERDATA_PATH/cartrack before updating or reinstalling.
+This is a standalone Pak. NX Redux resume and in-game menu integration
+are not provided.
+
+READ BEFORE WRITING
+
+Installing or restoring firmware can erase saved music or prevent the
+FM-1 from booting. Keep a separate verified backup. Normal boot is
+experimental and makes no backup. Use M-Bootloader 2.4 MIDI MODE for
+session backup and restore. Keep USB power and the data cable connected
+during writes.
+
+Hardware status and reports:
+docs/GUIDE.md
+source/HARDWARE.md
