@@ -4,9 +4,9 @@
 
 ![CartRack's Library with Felucca, ChoralRoot and InfeKt cartridges](docs/images/library.png)
 
-**v0.14.0 · Public alpha · TrimUI Brick Pro · KNULLI Scarab · ARM64**
+**v0.14.0 · Public alpha · TrimUI Brick Pro · KNULLI Scarab / NX Redux · ARM64**
 
-Get **CartRack-0.14.0-Knulli-arm64.zip** from this repository's **Releases** tab. GitHub's automatic source downloads don't include the app. [Installation and controls](docs/GUIDE.md) · [Compatibility](source/HARDWARE.md) · [Release notes](CHANGELOG.md)
+Get **CartRack-0.14.0-Knulli-arm64.zip** or **CartRack-0.14.0-NX-Redux-tg5040.zip** from this repository's **Releases** tab. GitHub's automatic source downloads don't include the app. [Installation and controls](docs/GUIDE.md) · [Compatibility](source/HARDWARE.md) · [Release notes](CHANGELOG.md)
 
 > [!WARNING]
 > Installing or restoring can erase your music or leave an FM-1 unable to boot. Keep a separate verified backup. **Normal boot is experimental and creates no backup.** You can explore the library without connecting a synth.
@@ -29,7 +29,7 @@ Looking for an ambient instrument? Open **Discover**, press **X**, enable **Ambi
 - **M-Bootloader 2.4 MIDI MODE** supports installing, backing up and restoring on the original instrument. Earlier builds have installed Felucca and FRASIL on real hardware. Same-unit session restore has also worked on hardware.
 - **Normal boot** targets compatible Felucca-family installers without requiring M-Bootloader. The two-stage transfer has passed simulation only. It cannot check the flash chip or unique unit ID.
 
-No synth firmware ships with CartRack. Standard Brick and Anbernic support remain unverified. This independent project has no affiliation with the hardware or firmware developers.
+No synth firmware ships with CartRack. The NX Redux `tg5040` Pak is packaged for TrimUI Brick Pro but has not yet been verified on hardware. Standard Brick and Anbernic support remain unverified. This independent project has no affiliation with the hardware or firmware developers.
 
 ## Help test
 
